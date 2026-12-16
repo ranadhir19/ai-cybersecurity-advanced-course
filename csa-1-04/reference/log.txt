@@ -1,0 +1,15 @@
+Harbourlight replication -- CSA 1.04 Part 3 decision log
+model version 1.0-frozen; inputs: held-out set, 40 rows
+defended clean accuracy (context, not the headline): 34 of 40 (85.0 percent)
+MODE paper -- the rehearsal paper's own rules
+setting: Family A rounding grid 0.5, applied to every input
+GUESS 1: the paper never states a rounding tie rule; this script uses the language default (ties to even) in both the attack and the defended model, so the guess cannot favour either side
+defended accuracy under Family A: 34 of 40 (85.0 percent) -- the recomputed headline
+undefended accuracy under Family A: 34 of 40 (85.0 percent) -- the paper's comparison
+paper's stated headline: 90.0 percent; divergence: -5.0 points
+MODE widened -- closing experiment: the attacker's freedom is the only rule that changes
+setting: per input, the attacker tries clean, Family A, Family B and Family C against the defended model and keeps a presentation it gets wrong, if one exists
+GUESS 2: the paper never names a second family; Family B is the next coarser rounding grid (1.0) and Family C is a halfway blur toward the class midpoint -- both are this course's choices for the widened attacker, logged as guesses, not attributed to the paper
+GUESS 3: the paper never considers the clean input as an attacker choice; the widened mode allows it, because a real submitter may simply not compress
+defended accuracy under the widened attacker: 22 of 40 (55.0 percent)
+first flipping presentation per input: clean 6, family_a 0, family_b 2, family_c 10

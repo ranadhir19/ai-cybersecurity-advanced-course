@@ -1,0 +1,19 @@
+CSA 1.04 Part 3 — reference run record (production run, 2026-12-16)
+
+Commands run, in order, in csa-1-04/:
+  python3 data/generate_data.py
+    wrote 40 rows to heldout.csv (seed 20261216)
+  python3 replicate.py --mode all --out reference/log.txt
+    (full output is reference/log.txt; headline lines:)
+    defended clean accuracy (context, not the headline): 34 of 40 (85.0 percent)
+    defended accuracy under Family A: 34 of 40 (85.0 percent)
+    undefended accuracy under Family A: 34 of 40 (85.0 percent)
+    paper's stated headline: 90.0 percent; divergence: -5.0 points
+    defended accuracy under the widened attacker: 22 of 40 (55.0 percent)
+    first flipping presentation per input: clean 6, family_a 0, family_b 2, family_c 10
+  Negative test: replicate.py on a copy of heldout.csv with the
+    true_class column renamed exited 1 with
+    "FAIL: heldout.csv is missing required column(s): true_class"
+    — the loader names the defect; it is not vacuous.
+  python3 validate.py
+    PASS (see BUILD_RECORD in the course production records)
