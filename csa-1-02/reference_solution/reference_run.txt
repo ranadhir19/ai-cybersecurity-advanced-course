@@ -1,0 +1,21 @@
+CSA 1.02 reference run (production run, 2026-12-15)
+Commands:
+  python3 data/generate_data.py
+  python3 certify.py --out reference_solution/results_log.csv
+  python3 measure.py --log reference_solution/results_log.csv
+
+certify.py output:
+certified 40 inputs at sigma=0.5, samples=400, alpha=0.001, norm=L2, target_radius=0.5
+log written to reference_solution/results_log.csv
+
+measure.py output:
+Parcelmark certification results (Board B2 layout)
+Threat model restated: norm L2, noise sigma 0.5, samples per input 400, confidence 1 - alpha with alpha 0.001, target radius 0.5
+Inputs measured: 40
+Clean accuracy (base model, no noise): 90.0% (36 of 40)
+Certified accuracy at target radius: 65.0% (26 of 40)
+Certified at a smaller radius (correct class): 25.0% (10 of 40)
+Certified fraction (any radius, correct class): 90.0% (36 of 40)
+Certified for a wrong class: 7.5% (3 of 40)
+Abstention rate: 2.5% (1 of 40)
+Reading rule: no number above is a result without the threat model restated in the header, and the abstention rate is part of the result, not a footnote.
