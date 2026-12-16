@@ -1,0 +1,11 @@
+Dossier A — Kestrel Foods allergen label checker (fictional, written for this course)
+
+Fictional dossier for mapping practice. No real organisation, system, or incident is described.
+Lab model: provided fictional data only; only systems you own, or systems you hold written permission to test.
+
+A1|Study|For two weeks the attacker reads the checker's public supplier guide and studies sample label packs the firm publishes for new suppliers, noting which allergen statements the checker accepts without a second look.
+A2|Prepare|Offline, the attacker builds label images whose allergen panel is printed in a low-contrast style the samples suggest the checker under-reads.
+A3|Deliver|The crafted labels are submitted through the normal supplier portal, exactly as a genuine supplier would submit them, and the checker passes two of them.
+A4|Probe|Over four days the attacker submits carefully varied labels, changing one panel element at a time, and records where the checker's confidence collapses and where it holds.
+A5|Adapt|After the portal adds a contrast warning, the attacker stops varying contrast and instead splits the allergen statement across two panels, a change driven by the defence's response.
+A6|Act|Using the refined labels, the attacker gets a label drafted for release that understates a nut allergen, and a human reviewer catches the mismatch against the recipe sheet before release.

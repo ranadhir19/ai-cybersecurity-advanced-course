@@ -1,0 +1,24 @@
+identifier,name,kind
+AML.TA0002,Reconnaissance,tactic
+AML.TA0003,Resource Development,tactic
+AML.TA0004,Initial Access,tactic
+AML.TA0000,AI Model Access,tactic
+AML.TA0001,AI Attack Adaptation,tactic
+AML.TA0005,Execution,tactic
+AML.TA0007,Defense Evasion,tactic
+AML.TA0011,Impact,tactic
+AML.T0000,Search Open Technical Databases,technique
+AML.T0002,Acquire Public AI Artifacts,technique
+AML.T0005,Replicate AI Model Behavior,technique
+AML.T0006,Active Scanning,technique
+AML.T0010,Supply Chain Compromise,technique
+AML.T0011,User Execution,technique
+AML.T0012,Valid Accounts,technique
+AML.T0015,Evade AI Model,technique
+AML.T0018,Manipulate AI Model,technique
+AML.T0020,Training Data Poisoning,technique
+AML.T0040,AI Model Inference API Access,technique
+AML.T0044,Full AI Model Access,technique
+AML.T0049,Exploit Public-Facing Application,technique
+AML.T0051,LLM Prompt Injection,technique
+AML.T0053,AI Agent Tool Invocation,technique

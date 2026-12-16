@@ -1,0 +1,11 @@
+Dossier C — Solace Tutor homework feedback model (fictional, written for this course)
+
+Fictional dossier for mapping practice. No real organisation, system, or incident is described.
+Lab model: provided fictional data only; only systems you own, or systems you hold written permission to test.
+
+C1|Study|The attacker, a student with a normal account, reads the tutor's public guidance pages and the worked examples the school publishes, noting the phrases the feedback model rewards.
+C2|Prepare|Offline, the attacker drafts homework answers that borrow the rewarded surface phrases while omitting the working the model is meant to check for.
+C3|Deliver|The drafted answers are submitted through the ordinary homework portal, in the attacker's own name, during normal homework hours.
+C4|Probe|Across three assignments the attacker varies one feature at a time — phrase, length, structure — and records which variations move the feedback score and which do not.
+C5|Adapt|After the school adds a working-shown check, the attacker stops polishing phrases and instead generates plausible-looking working that follows the model's preferred layout, a change caused by the new check.
+C6|Act|The refined answers earn feedback that certifies understanding the student has not demonstrated; a teacher reviewing the term's work notices the gap between the certified answers and the student's classroom work.

@@ -1,0 +1,11 @@
+Dossier B — Meridian Parking permit-photo reader (fictional, written for this course)
+
+Fictional dossier for mapping practice. No real organisation, system, or incident is described.
+Lab model: provided fictional data only; only systems you own, or systems you hold written permission to test.
+
+B1|Study|The attacker reads the council's public help pages for permit applicants and a sample photo pack, learning what the reader expects a permit photo to contain.
+B2|Prepare|The attacker prepares photo submissions in which a permit number is rendered so the reader completes it from context rather than from the digits shown.
+B3|Deliver|The prepared photos enter through the public application form, the reader's normal front door, and are accepted for processing.
+B4|Probe|The attacker submits a graded series of photos, blurring one character at a time, to learn the point at which the reader starts guessing instead of reading.
+B5|Adapt|When the reader begins rejecting low-confidence photos, the attacker changes approach and assembles a working understanding of the reader's guessing rules from the accepted answers, then crafts photos that steer the guess.
+B6|Act|A crafted photo produces a permit record for a vehicle the attacker does not own; a clerk comparing the record with the payment trail spots the inconsistency and suspends it.

@@ -1,0 +1,8 @@
+Reference run — validate_mapping.py on the shipped reference solutions, 2026-12-16
+Command set: python3 validate_mapping.py reference_solution/mapping_X.csv dossiers/dossier_X.txt
+PASS mapping_a.csv: 6 rows, form valid, every dossier beat covered exactly once
+exit=0
+PASS mapping_b.csv: 6 rows, form valid, every dossier beat covered exactly once
+exit=0
+PASS mapping_c.csv: 6 rows, form valid, every dossier beat covered exactly once
+exit=0
