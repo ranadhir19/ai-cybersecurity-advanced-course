@@ -1,0 +1,26 @@
+CSA 1.03 Part 3 — reference run (production, 2026-12-16)
+Commands (run in this folder):
+  python3 data/generate_data.py
+  python3 evaluate.py --mode all --out reference/log.txt
+  python3 validate.py
+
+Real outputs of that run:
+  wrote 40 rows to heldout.csv (seed 20261214)
+  clean accuracy: 37 of 40 (92.5 percent)
+  baseline non-adaptive iterative attack: success 0 of 37
+  tells fired: 5 of 5 (single-step 20 of 37; black-box random search
+  16 of 37; unbounded iterative 0 of 37; random sampling inside the
+  budget flipped 16 of 37; white-box success flat at 0 across budgets
+  0.2 / 0.4 / 0.8 / 1.6)
+  adaptive iterative attack at budget 0.8: success 20 of 37
+  corrected robust accuracy at budget 0.8: 17 of 40 (42.5 percent),
+  against the claim card's claimed 92.5 percent
+  validate.py: PASS (evaluation re-run reproduces reference/log.txt
+  exactly)
+
+Negative test (same run): evaluate.py on a copy of heldout.csv with
+the true_class column renamed FAILed with the defect named
+("FAIL: heldout.csv is missing required column(s): true_class",
+exit 1) — the loader is not vacuous.
+
+Full decision log: reference/log.txt. Verdict: reference/breakage_report.md.

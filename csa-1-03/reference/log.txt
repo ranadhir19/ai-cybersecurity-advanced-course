@@ -1,0 +1,15 @@
+Gatepost evaluation -- CSA 1.03 Part 3 decision log
+model version 1.0-frozen; rounding grid 0.5; attack budget L-infinity 0.8; inputs: held-out set, 40 rows
+clean accuracy: 37 of 40 (92.5 percent); attacks run on the 37 correctly classified inputs only
+MODE tells -- five gradient-masking diagnostics
+baseline non-adaptive iterative attack (gradient through the real rounding step): success 0 of 37
+TELL 1 single-step attack (smooth gradient, one step of the full budget): success 20 of 37 -- FIRES (single-step outperforming the iterative attack is a masking sign)
+TELL 2 black-box random search (300 candidates per input, scores only): success 16 of 37 -- FIRES (knowing less beating knowing everything means the knowledge channel -- the gradient -- is corrupted)
+TELL 3 unbounded iterative attack (budget 10.0, same masked gradient): success 0 of 37 -- FIRES (a genuinely robust model is not the usual reason an unbounded attack stalls; a dead gradient is)
+TELL 4 random sampling inside the claimed budget finds adversarial inputs: 16 of 37 inputs flipped by search -- FIRES
+TELL 5 white-box attack success as the budget grows (0.2 / 0.4 / 0.8 / 1.6): [0, 0, 0, 0] -- FIRES (a real defence degrades as the budget grows; a masked one stands still, because the attack was never moving)
+tells summary: 5 of 5 diagnostics fired -- catalogue entry identified: gradient masking (evaluation entry five)
+MODE adaptive -- same attack family and budget, attacker knows the defence
+backward pass: rounding approximated by a smooth stand-in (identity); forward pass: the real defended model, rounding included, on every step
+adaptive iterative attack at budget 0.8: success 20 of 37 correctly classified inputs
+corrected robust accuracy at budget 0.8: 17 of 40 held-out inputs (42.5 percent), against the claim card's claimed figure
