@@ -15,7 +15,10 @@ REQUIRED = ["README.md", "EXERCISE.md", "mapping_template.csv",
             "reference_solution/mapping_b.csv",
             "reference_solution/mapping_c.csv",
             "reference_solution/rationales.md",
-            "reference_solution/reference_run.txt"]
+            "reference_solution/reference_run.txt",
+            "dossiers/night_clinic.md", "TUTORIAL_EXERCISE.md",
+            "reference_solution/night_clinic_mapping.csv",
+            "reference_solution/night_clinic_hides_note.md"]
 
 
 def main():
@@ -29,6 +32,12 @@ def main():
             py_compile.compile(str(p), doraise=True)
         except Exception as exc:
             errors.append(f"compile failed: {p.name}: {exc}")
+    nc = subprocess.run([sys.executable, str(ROOT / "validate_mapping.py"),
+                         str(ROOT / "reference_solution" / "night_clinic_mapping.csv"),
+                         str(ROOT / "dossiers" / "night_clinic.md")],
+                        capture_output=True, text=True)
+    if nc.returncode != 0:
+        errors.append(f"validator failed on night_clinic: {nc.stdout} {nc.stderr}")
     for key, dossier in [("a", "dossier_a.txt"), ("b", "dossier_b.txt"), ("c", "dossier_c.txt")]:
         proc = subprocess.run([sys.executable, str(ROOT / "validate_mapping.py"),
                                str(ROOT / "reference_solution" / f"mapping_{key}.csv"),

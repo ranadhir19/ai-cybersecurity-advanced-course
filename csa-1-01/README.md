@@ -41,6 +41,10 @@ about placements.
   (reference_run.txt), and written rationales for the two hardest
   placements per dossier.
 - EXERCISE.md — what the learner produces, and how Part 4 grades it.
+- dossiers/night_clinic.md — the Part 4 Tutorial incident (a fictional
+  telehealth scheduling assistant), with its reference mapping and
+  hides-note in reference_solution/ and the graded exercise text in
+  TUTORIAL_EXERCISE.md (pass mark 7 of 10, redo routing stated).
 - validate.py — the folder harness: compiles the Python, runs the
   validator on the reference solutions, and checks the folder is
   complete.

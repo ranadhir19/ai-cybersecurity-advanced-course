@@ -6,3 +6,4 @@ PASS mapping_b.csv: 6 rows, form valid, every dossier beat covered exactly once
 exit=0
 PASS mapping_c.csv: 6 rows, form valid, every dossier beat covered exactly once
 exit=0
+PASS night_clinic_mapping.csv: 6 rows, form valid, every dossier beat covered exactly once
