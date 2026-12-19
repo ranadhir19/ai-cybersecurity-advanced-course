@@ -17,7 +17,9 @@ REQUIRED = ["README.md", "EXERCISE.md", "claim_card.md",
             "data/generate_data.py", "data/PROVENANCE.md",
             "data/heldout.csv",
             "reference/breakage_report.md", "reference/log.txt",
-            "reference/reference_run.txt"]
+            "reference/reference_run.txt",
+            "lantern_abstract.md", "protocol_template.md",
+            "reference/reference_protocol.md"]
 
 
 def main():
@@ -41,6 +43,18 @@ def main():
         rows = list(csv.DictReader(fh))
     if len(rows) != 40:
         errors.append(f"heldout.csv has {len(rows)} rows, expected 40")
+    part4 = {
+        "lantern_abstract.md": ["adversary", "adaptive", "pass threshold"],
+        "protocol_template.md": ["Adequacy test", "Adversary specified 3",
+                                 "adaptivity operationalised 4"],
+        "reference/reference_protocol.md": ["Block 1", "Block 2", "Block 3",
+                                            "margin"],
+    }
+    for rel, needles in part4.items():
+        text = (ROOT / rel).read_text(encoding="utf-8").lower()
+        for needle in needles:
+            if needle.lower() not in text:
+                errors.append(f"{rel} is missing required content: {needle}")
     with tempfile.TemporaryDirectory() as tmp:
         log_path = pathlib.Path(tmp) / "log.txt"
         run = subprocess.run(
