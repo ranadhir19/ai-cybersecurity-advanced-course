@@ -17,7 +17,9 @@ REQUIRED = ["README.md", "EXERCISE.md", "certify.py", "measure.py",
             "data/train.csv", "data/heldout.csv",
             "reference_solution/results_log.csv",
             "reference_solution/results_table.txt",
-            "reference_solution/reference_run.txt"]
+            "reference_solution/reference_run.txt",
+            "vendor_claim/shieldmark_page.md",
+            "reference_solution/shieldmark_verdict.md"]
 
 
 def run(cmd, cwd):

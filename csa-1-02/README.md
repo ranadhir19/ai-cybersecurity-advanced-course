@@ -33,6 +33,15 @@ or data.
 - reference_solution/ — the course's own production run: the full
   results log, the results table measure.py printed from it, and the
   recorded run output.
+- vendor_claim/shieldmark_page.md — the fictional Shieldmark vendor
+  claim page that Part 4 (Tutorial) grades: a "certified robust"
+  headline with no norm, no radius, an unlabelled accuracy figure, no
+  abstention rate, an unnamed dataset, and a certificate issued for
+  an earlier version than the one for sale. Every defect is
+  deliberate.
+- reference_solution/shieldmark_verdict.md — the course's one-page
+  reference verdict on the Shieldmark page (Part 4 self-marking;
+  rubric 4/3/3 of 10, pass mark 7).
 - EXERCISE.md — the Part 3 viewer exercise (re-run at a second noise
   level; the graded deliverable for this topic is Part 4's verdict).
 - validate.py — the folder harness: completeness, compilation, a
