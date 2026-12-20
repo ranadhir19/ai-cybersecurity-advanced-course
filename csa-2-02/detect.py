@@ -49,7 +49,7 @@ def main():
             lines.append(f"{r['event_id']} ALERT reason={reason}")
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out,"w",newline="",encoding="utf-8") as fh:
-        wr = csv.DictWriter(fh, fieldnames=["event_id","timestamp","source","account","host","mailbox","bytes_out","reason"])
+        wr = csv.DictWriter(fh, lineterminator="\n", fieldnames=["event_id","timestamp","source","account","host","mailbox","bytes_out","reason"])
         wr.writeheader()
         for a in alerts:
             wr.writerow({k: a[k] for k in ["event_id","timestamp","source","account","host","mailbox","bytes_out","reason"]})

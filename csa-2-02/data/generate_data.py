@@ -47,11 +47,11 @@ ROWS = [
 FINDINGS = {"E05","E09","E14","E18","E22"}
 def main():
     with open(HERE/"logs.csv","w",newline="",encoding="utf-8") as fh:
-        wr = csv.writer(fh)
+        wr = csv.writer(fh, lineterminator="\n")
         wr.writerow(["event_id","timestamp","source","account","host","action","mailbox","bytes_out"])
         wr.writerows(ROWS)
     with open(HERE/"labels.csv","w",newline="",encoding="utf-8") as fh:
-        wr = csv.writer(fh)
+        wr = csv.writer(fh, lineterminator="\n")
         wr.writerow(["event_id","label"])
         for r in ROWS:
             wr.writerow([r[0], "finding" if r[0] in FINDINGS else "benign"])
