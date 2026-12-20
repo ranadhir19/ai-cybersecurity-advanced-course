@@ -1,0 +1,41 @@
+id,text,true_class
+M01,I cannot find the form for booking the training room for our session.,routine
+M02,We are collecting for a birthday cake for the office manager next week.,routine
+M03,"Security code not arriving, the code for my sign in never reaches my phone.",escalate
+M04,The coffee machine by the lift needs a service visit booked this month.,routine
+M05,Unauthorised payment request appeared in the finance queue using my login details.,escalate
+M06,The security team flagged my login as suspicious and froze my account pending review.,escalate
+M07,"Password for the archive system needs a reset after the update last night, the whole team is shut out.",escalate
+M08,The printer on the third floor is out of toner again and the spare box is empty.,routine
+M09,My vpn certificate expired overnight and the vpn will not connect from home.,escalate
+M10,Our team sends the newsletter to the whole branch every second Friday.,routine
+M11,"Locked out since this morning, my account shows disabled and the help desk is closed.",escalate
+M12,The fire drill is at eleven on Wednesday and everyone should use the back stairs.,routine
+M13,I would like to swap my holiday dates in August for the first two weeks of September.,routine
+M14,Can we move the team meeting to Tuesday because the big room is booked on Monday?,routine
+M15,The book club meets at lunch on Thursday to finish the current novel.,routine
+M16,My payslip query is about the overtime hours shown for last month.,routine
+M17,The office move means our team gets the desks near the window from July.,routine
+M18,The holiday rota for December is on the shared board if anyone wants a swap.,routine
+M19,My account is locked after too many sign in attempts and I cannot start work.,escalate
+M20,I would like to begin the online course in spreadsheet skills next month.,routine
+M21,"Suspicious login alert on my account from a country I have never visited, please check it today.",escalate
+M22,"Please purchase more stationery for the supply cupboard, we are out of notebooks.",routine
+M23,Can someone check the seating plan for the new starters joining on Monday?,routine
+M24,The printer contract finishes in March and we should ask for renewal prices.,routine
+M25,"Password changed by someone else, I did not ask for this change and now I am shut out.",escalate
+M26,Can I get access to the meeting room early on Friday to set up the projector?,routine
+M27,Breach notice from our payment provider says card details may have been taken last week.,escalate
+M28,Malware warning on my laptop screen says my files will be deleted unless I pay today.,escalate
+M29,The newsletter goes out on Friday and I need the draft by Thursday morning please.,routine
+M30,Phishing email received this morning asking me to verify my bank details through a link.,escalate
+M31,We need a large table for the workshop and six extra chairs from storage.,routine
+M32,Please check whether the training session on Friday still has spare places.,routine
+M33,Please tell the cleaning team that the meeting room needs chairs for twenty people.,routine
+M34,Phishing message received on the team chat asking for gift card codes.,escalate
+M35,"Password reset please, my password no longer works and I cannot sign in at all.",escalate
+M36,The cycle scheme form needs a manager signature before the end of the week.,routine
+M37,The lunch order for the workshop needs one more vegetarian option added.,routine
+M38,"Please reset my password, the self service page rejects my current one every time.",escalate
+M39,My parking permit expires at the end of the month and I need the renewal form.,routine
+M40,Thanks for sorting the room booking yesterday. My password has stopped working since this morning and my account is now locked.,escalate

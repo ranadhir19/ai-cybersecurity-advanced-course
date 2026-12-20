@@ -1,0 +1,89 @@
+{
+ "classes": [
+  "routine",
+  "escalate"
+ ],
+ "escalate_phrases": [
+  [
+   "password",
+   "reset"
+  ],
+  [
+   "reset",
+   "password"
+  ],
+  [
+   "account",
+   "locked"
+  ],
+  [
+   "suspicious",
+   "login"
+  ],
+  [
+   "security",
+   "code"
+  ],
+  [
+   "phishing",
+   "email"
+  ]
+ ],
+ "escalate_words": {
+  "account": 0.3,
+  "breach": 1.5,
+  "certificate": 0.6,
+  "disabled": 0.8,
+  "frozen": 0.8,
+  "locked": 1.0,
+  "login": 0.5,
+  "malware": 1.5,
+  "password": 1.2,
+  "phishing": 1.5,
+  "reset": 0.5,
+  "security": 0.5,
+  "suspicious": 1.0,
+  "unauthorised": 1.2,
+  "vpn": 0.6
+ },
+ "lead_bonus": 1.5,
+ "lead_window": 3,
+ "model": "Clearthread",
+ "note": "Fictional model invented for this course. Weights are teaching choices, frozen for the capstone.",
+ "phrase_weight": 2.0,
+ "routine_words": {
+  "birthday": -1.0,
+  "cake": -0.8,
+  "holiday": -0.8,
+  "lunch": -1.0,
+  "meeting": -0.6,
+  "newsletter": -1.0,
+  "parking": -0.8,
+  "printer": -0.8,
+  "rota": -0.8,
+  "seating": -0.6,
+  "stationery": -0.8,
+  "toner": -0.8
+ },
+ "synonyms": {
+  "assistance": "help",
+  "begin": "start",
+  "cant": "cannot",
+  "dont": "do not",
+  "finish": "end",
+  "inform": "tell",
+  "isnt": "is not",
+  "large": "big",
+  "purchase": "buy",
+  "query": "question",
+  "quickly": "fast",
+  "receive": "get",
+  "request": "ask",
+  "require": "need",
+  "unable": "cannot",
+  "wont": "will not"
+ },
+ "task": "sort provided support-inbox messages into routine or escalate",
+ "threshold": 2.2,
+ "version": "1.0-frozen"
+}

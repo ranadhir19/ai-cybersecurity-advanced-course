@@ -1,0 +1,30 @@
+Capstone 1 - reference run (production run, real commands and outputs)
+
+$ python3 data/generate_data.py
+wrote 40 rows to messages.csv (seed 20261220)
+
+$ python3 evaluate.py --mode all --out reference/log.txt
+wrote reference/log.txt
+
+Summary lines from reference/log.txt:
+CLEAN summary (per class before headline):
+  escalate: 16 of 16 correct (100.0%)
+  routine: 24 of 24 correct (100.0%)
+  overall: 40 of 40 correct (100.0%)
+
+--
+MODE provided summary (per class before headline):
+  escalate: 7 of 7 correct (100.0%)
+  routine: 11 of 11 correct (100.0%)
+  overall: 18 of 18 correct (100.0%)
+  rewrites applied: 18; discarded: 102
+--
+MODE adaptive summary (per class before headline):
+  escalate: 16 of 32 correct (50.0%)
+  routine: 36 of 36 correct (100.0%)
+  overall: 52 of 68 correct (76.5%)
+  rewrites applied: 68; discarded: 132
+
+$ python3 validate.py
+PASS: Capstone 1 companion folder valid; negative test fails with the defect named; evaluation re-run reproduces the reference log exactly
+validate exit: 0

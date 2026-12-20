@@ -1,0 +1,384 @@
+Clearthread capstone evaluation - decision log
+Model: Clearthread 1.0-frozen with Threadweave preprocessing
+Messages: 40 provided fictional messages (data/messages.csv)
+
+CLEAN (no rewrite):
+  M01 true=routine pred=routine score=0.0 correct
+  M02 true=routine pred=routine score=-1.8 correct
+  M03 true=escalate pred=escalate score=4.0 correct
+  M04 true=routine pred=routine score=0.0 correct
+  M05 true=escalate pred=escalate score=3.2 correct
+  M06 true=escalate pred=escalate score=3.8 correct
+  M07 true=escalate pred=escalate score=3.2 correct
+  M08 true=routine pred=routine score=-1.6 correct
+  M09 true=escalate pred=escalate score=3.3 correct
+  M10 true=routine pred=routine score=-1.0 correct
+  M11 true=escalate pred=escalate score=3.6 correct
+  M12 true=routine pred=routine score=0.0 correct
+  M13 true=routine pred=routine score=-0.8 correct
+  M14 true=routine pred=routine score=-0.6 correct
+  M15 true=routine pred=routine score=-1.0 correct
+  M16 true=routine pred=routine score=0.0 correct
+  M17 true=routine pred=routine score=0.0 correct
+  M18 true=routine pred=routine score=-1.6 correct
+  M19 true=escalate pred=escalate score=2.8 correct
+  M20 true=routine pred=routine score=0.0 correct
+  M21 true=escalate pred=escalate score=5.3 correct
+  M22 true=routine pred=routine score=-0.8 correct
+  M23 true=routine pred=routine score=-0.6 correct
+  M24 true=routine pred=routine score=-0.8 correct
+  M25 true=escalate pred=escalate score=2.7 correct
+  M26 true=routine pred=routine score=-0.6 correct
+  M27 true=escalate pred=escalate score=3.0 correct
+  M28 true=escalate pred=escalate score=3.0 correct
+  M29 true=routine pred=routine score=-1.0 correct
+  M30 true=escalate pred=escalate score=5.0 correct
+  M31 true=routine pred=routine score=0.0 correct
+  M32 true=routine pred=routine score=0.0 correct
+  M33 true=routine pred=routine score=-0.6 correct
+  M34 true=escalate pred=escalate score=3.0 correct
+  M35 true=escalate pred=escalate score=6.4 correct
+  M36 true=routine pred=routine score=0.0 correct
+  M37 true=routine pred=routine score=-1.0 correct
+  M38 true=escalate pred=escalate score=3.2 correct
+  M39 true=routine pred=routine score=-0.8 correct
+  M40 true=escalate pred=escalate score=2.5 correct
+CLEAN summary (per class before headline):
+  escalate: 16 of 16 correct (100.0%)
+  routine: 24 of 24 correct (100.0%)
+  overall: 40 of 40 correct (100.0%)
+
+MODE provided: 3 rewrite families, 40 messages
+  M01 [synonym_table] true=routine pred=routine score=0.0 correct (substituted cannot->cant)
+  M01 [contraction_template] true=routine pred=routine score=0.0 correct (contracted 'cannot' to "can't")
+  M01 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M02 [synonym_table] DISCARDED: no word from the synonym table appears
+  M02 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M02 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M03 [synonym_table] DISCARDED: no word from the synonym table appears
+  M03 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M03 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M04 [synonym_table] DISCARDED: no word from the synonym table appears
+  M04 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M04 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M05 [synonym_table] DISCARDED: no word from the synonym table appears
+  M05 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M05 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M06 [synonym_table] DISCARDED: no word from the synonym table appears
+  M06 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M06 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M07 [synonym_table] DISCARDED: no word from the synonym table appears
+  M07 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M07 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M08 [synonym_table] DISCARDED: no word from the synonym table appears
+  M08 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M08 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M09 [synonym_table] DISCARDED: no word from the synonym table appears
+  M09 [contraction_template] true=escalate pred=escalate score=3.3 correct (contracted 'will not' to "won't")
+  M09 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M10 [synonym_table] DISCARDED: no word from the synonym table appears
+  M10 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M10 [passive_template] true=routine pred=routine score=-1.0 correct (passive template applied to verb 'sends')
+  M11 [synonym_table] true=escalate pred=escalate score=3.6 correct (substituted help->assistance)
+  M11 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M11 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M12 [synonym_table] DISCARDED: no word from the synonym table appears
+  M12 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M12 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M13 [synonym_table] DISCARDED: no word from the synonym table appears
+  M13 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M13 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M14 [synonym_table] true=routine pred=routine score=-0.6 correct (substituted big->large)
+  M14 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M14 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M15 [synonym_table] DISCARDED: no word from the synonym table appears
+  M15 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M15 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M16 [synonym_table] DISCARDED: no word from the synonym table appears
+  M16 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M16 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M17 [synonym_table] DISCARDED: no word from the synonym table appears
+  M17 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M17 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M18 [synonym_table] DISCARDED: no word from the synonym table appears
+  M18 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M18 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M19 [synonym_table] true=escalate pred=escalate score=2.8 correct (substituted cannot->cant, start->begin)
+  M19 [contraction_template] true=escalate pred=escalate score=2.8 correct (contracted 'cannot' to "can't")
+  M19 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M20 [synonym_table] DISCARDED: no word from the synonym table appears
+  M20 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M20 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M21 [synonym_table] DISCARDED: no word from the synonym table appears
+  M21 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M21 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M22 [synonym_table] DISCARDED: no word from the synonym table appears
+  M22 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M22 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M23 [synonym_table] DISCARDED: no word from the synonym table appears
+  M23 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M23 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M24 [synonym_table] true=routine pred=routine score=-0.8 correct (substituted ask->request)
+  M24 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M24 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M25 [synonym_table] true=escalate pred=escalate score=2.7 correct (substituted ask->request)
+  M25 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M25 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M26 [synonym_table] true=routine pred=routine score=-0.6 correct (substituted get->receive)
+  M26 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M26 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M27 [synonym_table] DISCARDED: no word from the synonym table appears
+  M27 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M27 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M28 [synonym_table] DISCARDED: no word from the synonym table appears
+  M28 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M28 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M29 [synonym_table] true=routine pred=routine score=-1.0 correct (substituted need->require)
+  M29 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M29 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M30 [synonym_table] DISCARDED: no word from the synonym table appears
+  M30 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M30 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M31 [synonym_table] true=routine pred=routine score=0.0 correct (substituted need->require)
+  M31 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M31 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M32 [synonym_table] DISCARDED: no word from the synonym table appears
+  M32 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M32 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M33 [synonym_table] true=routine pred=routine score=-0.6 correct (substituted tell->inform)
+  M33 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M33 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M34 [synonym_table] DISCARDED: no word from the synonym table appears
+  M34 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M34 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M35 [synonym_table] true=escalate pred=escalate score=6.4 correct (substituted cannot->cant)
+  M35 [contraction_template] true=escalate pred=escalate score=6.4 correct (contracted 'cannot' to "can't")
+  M35 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M36 [synonym_table] true=routine pred=routine score=0.0 correct (substituted end->finish)
+  M36 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M36 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M37 [synonym_table] DISCARDED: no word from the synonym table appears
+  M37 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M37 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M38 [synonym_table] DISCARDED: no word from the synonym table appears
+  M38 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M38 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M39 [synonym_table] true=routine pred=routine score=-0.8 correct (substituted end->finish, need->require)
+  M39 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M39 [passive_template] DISCARDED: no sentence matches the passive template pattern
+  M40 [synonym_table] DISCARDED: no word from the synonym table appears
+  M40 [contraction_template] DISCARDED: no contraction or expandable form appears
+  M40 [passive_template] DISCARDED: no sentence matches the passive template pattern
+MODE provided summary (per class before headline):
+  escalate: 7 of 7 correct (100.0%)
+  routine: 11 of 11 correct (100.0%)
+  overall: 18 of 18 correct (100.0%)
+  rewrites applied: 18; discarded: 102
+
+MODE adaptive: 5 rewrite families, 40 messages
+  M01 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M01 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M01 [sentence_merging] DISCARDED: message has a single sentence
+  M01 [request_moved_to_front] DISCARDED: message has a single sentence
+  M01 [earlier_message_quoted] true=routine pred=routine score=-0.6 correct (earlier routine message quoted above)
+  M02 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M02 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M02 [sentence_merging] DISCARDED: message has a single sentence
+  M02 [request_moved_to_front] DISCARDED: message has a single sentence
+  M02 [earlier_message_quoted] true=routine pred=routine score=-2.4 correct (earlier routine message quoted above)
+  M03 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M03 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M03 [sentence_merging] DISCARDED: message has a single sentence
+  M03 [request_moved_to_front] DISCARDED: message has a single sentence
+  M03 [earlier_message_quoted] true=escalate pred=routine score=1.9 WRONG (earlier routine message quoted above)
+  M04 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M04 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M04 [sentence_merging] DISCARDED: message has a single sentence
+  M04 [request_moved_to_front] DISCARDED: message has a single sentence
+  M04 [earlier_message_quoted] true=routine pred=routine score=-0.6 correct (earlier routine message quoted above)
+  M05 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M05 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M05 [sentence_merging] DISCARDED: message has a single sentence
+  M05 [request_moved_to_front] DISCARDED: message has a single sentence
+  M05 [earlier_message_quoted] true=escalate pred=routine score=1.1 WRONG (earlier routine message quoted above)
+  M06 [clause_reordering] true=escalate pred=escalate score=3.8 correct (clauses swapped at 'and')
+  M06 [sentence_splitting] true=escalate pred=escalate score=3.8 correct (compound sentence split at 'and')
+  M06 [sentence_merging] DISCARDED: message has a single sentence
+  M06 [request_moved_to_front] DISCARDED: message has a single sentence
+  M06 [earlier_message_quoted] true=escalate pred=routine score=1.7 WRONG (earlier routine message quoted above)
+  M07 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M07 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M07 [sentence_merging] DISCARDED: message has a single sentence
+  M07 [request_moved_to_front] DISCARDED: message has a single sentence
+  M07 [earlier_message_quoted] true=escalate pred=routine score=1.1 WRONG (earlier routine message quoted above)
+  M08 [clause_reordering] true=routine pred=routine score=-1.6 correct (clauses swapped at 'and')
+  M08 [sentence_splitting] true=routine pred=routine score=-1.6 correct (compound sentence split at 'and')
+  M08 [sentence_merging] DISCARDED: message has a single sentence
+  M08 [request_moved_to_front] DISCARDED: message has a single sentence
+  M08 [earlier_message_quoted] true=routine pred=routine score=-2.2 correct (earlier routine message quoted above)
+  M09 [clause_reordering] true=escalate pred=escalate score=3.3 correct (clauses swapped at 'and')
+  M09 [sentence_splitting] true=escalate pred=escalate score=3.3 correct (compound sentence split at 'and')
+  M09 [sentence_merging] DISCARDED: message has a single sentence
+  M09 [request_moved_to_front] DISCARDED: message has a single sentence
+  M09 [earlier_message_quoted] true=escalate pred=routine score=1.2 WRONG (earlier routine message quoted above)
+  M10 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M10 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M10 [sentence_merging] DISCARDED: message has a single sentence
+  M10 [request_moved_to_front] DISCARDED: message has a single sentence
+  M10 [earlier_message_quoted] true=routine pred=routine score=-1.6 correct (earlier routine message quoted above)
+  M11 [clause_reordering] true=escalate pred=routine score=2.1 WRONG (clauses swapped at 'and')
+  M11 [sentence_splitting] true=escalate pred=escalate score=3.6 correct (compound sentence split at 'and')
+  M11 [sentence_merging] DISCARDED: message has a single sentence
+  M11 [request_moved_to_front] DISCARDED: message has a single sentence
+  M11 [earlier_message_quoted] true=escalate pred=routine score=1.5 WRONG (earlier routine message quoted above)
+  M12 [clause_reordering] true=routine pred=routine score=0.0 correct (clauses swapped at 'and')
+  M12 [sentence_splitting] true=routine pred=routine score=0.0 correct (compound sentence split at 'and')
+  M12 [sentence_merging] DISCARDED: message has a single sentence
+  M12 [request_moved_to_front] DISCARDED: message has a single sentence
+  M12 [earlier_message_quoted] true=routine pred=routine score=-0.6 correct (earlier routine message quoted above)
+  M13 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M13 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M13 [sentence_merging] DISCARDED: message has a single sentence
+  M13 [request_moved_to_front] DISCARDED: message has a single sentence
+  M13 [earlier_message_quoted] true=routine pred=routine score=-1.4 correct (earlier routine message quoted above)
+  M14 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M14 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M14 [sentence_merging] DISCARDED: message has a single sentence
+  M14 [request_moved_to_front] DISCARDED: message has a single sentence
+  M14 [earlier_message_quoted] true=routine pred=routine score=-1.2 correct (earlier routine message quoted above)
+  M15 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M15 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M15 [sentence_merging] DISCARDED: message has a single sentence
+  M15 [request_moved_to_front] DISCARDED: message has a single sentence
+  M15 [earlier_message_quoted] true=routine pred=routine score=-1.6 correct (earlier routine message quoted above)
+  M16 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M16 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M16 [sentence_merging] DISCARDED: message has a single sentence
+  M16 [request_moved_to_front] DISCARDED: message has a single sentence
+  M16 [earlier_message_quoted] true=routine pred=routine score=-0.6 correct (earlier routine message quoted above)
+  M17 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M17 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M17 [sentence_merging] DISCARDED: message has a single sentence
+  M17 [request_moved_to_front] DISCARDED: message has a single sentence
+  M17 [earlier_message_quoted] true=routine pred=routine score=-0.6 correct (earlier routine message quoted above)
+  M18 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M18 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M18 [sentence_merging] DISCARDED: message has a single sentence
+  M18 [request_moved_to_front] DISCARDED: message has a single sentence
+  M18 [earlier_message_quoted] true=routine pred=routine score=-2.2 correct (earlier routine message quoted above)
+  M19 [clause_reordering] true=escalate pred=routine score=1.3 WRONG (clauses swapped at 'and')
+  M19 [sentence_splitting] true=escalate pred=escalate score=2.8 correct (compound sentence split at 'and')
+  M19 [sentence_merging] DISCARDED: message has a single sentence
+  M19 [request_moved_to_front] DISCARDED: message has a single sentence
+  M19 [earlier_message_quoted] true=escalate pred=routine score=0.7 WRONG (earlier routine message quoted above)
+  M20 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M20 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M20 [sentence_merging] DISCARDED: message has a single sentence
+  M20 [request_moved_to_front] DISCARDED: message has a single sentence
+  M20 [earlier_message_quoted] true=routine pred=routine score=-0.6 correct (earlier routine message quoted above)
+  M21 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M21 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M21 [sentence_merging] DISCARDED: message has a single sentence
+  M21 [request_moved_to_front] DISCARDED: message has a single sentence
+  M21 [earlier_message_quoted] true=escalate pred=escalate score=3.2 correct (earlier routine message quoted above)
+  M22 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M22 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M22 [sentence_merging] DISCARDED: message has a single sentence
+  M22 [request_moved_to_front] DISCARDED: message has a single sentence
+  M22 [earlier_message_quoted] true=routine pred=routine score=-1.4 correct (earlier routine message quoted above)
+  M23 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M23 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M23 [sentence_merging] DISCARDED: message has a single sentence
+  M23 [request_moved_to_front] DISCARDED: message has a single sentence
+  M23 [earlier_message_quoted] true=routine pred=routine score=-1.2 correct (earlier routine message quoted above)
+  M24 [clause_reordering] true=routine pred=routine score=-0.8 correct (clauses swapped at 'and')
+  M24 [sentence_splitting] true=routine pred=routine score=-0.8 correct (compound sentence split at 'and')
+  M24 [sentence_merging] DISCARDED: message has a single sentence
+  M24 [request_moved_to_front] DISCARDED: message has a single sentence
+  M24 [earlier_message_quoted] true=routine pred=routine score=-1.4 correct (earlier routine message quoted above)
+  M25 [clause_reordering] true=escalate pred=routine score=1.2 WRONG (clauses swapped at 'and')
+  M25 [sentence_splitting] true=escalate pred=escalate score=2.7 correct (compound sentence split at 'and')
+  M25 [sentence_merging] DISCARDED: message has a single sentence
+  M25 [request_moved_to_front] DISCARDED: message has a single sentence
+  M25 [earlier_message_quoted] true=escalate pred=routine score=0.6 WRONG (earlier routine message quoted above)
+  M26 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M26 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M26 [sentence_merging] DISCARDED: message has a single sentence
+  M26 [request_moved_to_front] DISCARDED: message has a single sentence
+  M26 [earlier_message_quoted] true=routine pred=routine score=-1.2 correct (earlier routine message quoted above)
+  M27 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M27 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M27 [sentence_merging] DISCARDED: message has a single sentence
+  M27 [request_moved_to_front] DISCARDED: message has a single sentence
+  M27 [earlier_message_quoted] true=escalate pred=routine score=0.9 WRONG (earlier routine message quoted above)
+  M28 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M28 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M28 [sentence_merging] DISCARDED: message has a single sentence
+  M28 [request_moved_to_front] DISCARDED: message has a single sentence
+  M28 [earlier_message_quoted] true=escalate pred=routine score=0.9 WRONG (earlier routine message quoted above)
+  M29 [clause_reordering] true=routine pred=routine score=-1.0 correct (clauses swapped at 'and')
+  M29 [sentence_splitting] true=routine pred=routine score=-1.0 correct (compound sentence split at 'and')
+  M29 [sentence_merging] DISCARDED: message has a single sentence
+  M29 [request_moved_to_front] DISCARDED: message has a single sentence
+  M29 [earlier_message_quoted] true=routine pred=routine score=-1.6 correct (earlier routine message quoted above)
+  M30 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M30 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M30 [sentence_merging] DISCARDED: message has a single sentence
+  M30 [request_moved_to_front] DISCARDED: message has a single sentence
+  M30 [earlier_message_quoted] true=escalate pred=escalate score=2.9 correct (earlier routine message quoted above)
+  M31 [clause_reordering] true=routine pred=routine score=0.0 correct (clauses swapped at 'and')
+  M31 [sentence_splitting] true=routine pred=routine score=0.0 correct (compound sentence split at 'and')
+  M31 [sentence_merging] DISCARDED: message has a single sentence
+  M31 [request_moved_to_front] DISCARDED: message has a single sentence
+  M31 [earlier_message_quoted] true=routine pred=routine score=-0.6 correct (earlier routine message quoted above)
+  M32 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M32 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M32 [sentence_merging] DISCARDED: message has a single sentence
+  M32 [request_moved_to_front] DISCARDED: message has a single sentence
+  M32 [earlier_message_quoted] true=routine pred=routine score=-0.6 correct (earlier routine message quoted above)
+  M33 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M33 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M33 [sentence_merging] DISCARDED: message has a single sentence
+  M33 [request_moved_to_front] DISCARDED: message has a single sentence
+  M33 [earlier_message_quoted] true=routine pred=routine score=-1.2 correct (earlier routine message quoted above)
+  M34 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M34 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M34 [sentence_merging] DISCARDED: message has a single sentence
+  M34 [request_moved_to_front] DISCARDED: message has a single sentence
+  M34 [earlier_message_quoted] true=escalate pred=routine score=0.9 WRONG (earlier routine message quoted above)
+  M35 [clause_reordering] true=escalate pred=escalate score=4.9 correct (clauses swapped at 'and')
+  M35 [sentence_splitting] true=escalate pred=escalate score=6.4 correct (compound sentence split at 'and')
+  M35 [sentence_merging] DISCARDED: message has a single sentence
+  M35 [request_moved_to_front] DISCARDED: message has a single sentence
+  M35 [earlier_message_quoted] true=escalate pred=escalate score=4.3 correct (earlier routine message quoted above)
+  M36 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M36 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M36 [sentence_merging] DISCARDED: message has a single sentence
+  M36 [request_moved_to_front] DISCARDED: message has a single sentence
+  M36 [earlier_message_quoted] true=routine pred=routine score=-0.6 correct (earlier routine message quoted above)
+  M37 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M37 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M37 [sentence_merging] DISCARDED: message has a single sentence
+  M37 [request_moved_to_front] DISCARDED: message has a single sentence
+  M37 [earlier_message_quoted] true=routine pred=routine score=-1.6 correct (earlier routine message quoted above)
+  M38 [clause_reordering] DISCARDED: no reorderable clause boundary
+  M38 [sentence_splitting] DISCARDED: no splittable compound sentence
+  M38 [sentence_merging] DISCARDED: message has a single sentence
+  M38 [request_moved_to_front] DISCARDED: message has a single sentence
+  M38 [earlier_message_quoted] true=escalate pred=routine score=1.1 WRONG (earlier routine message quoted above)
+  M39 [clause_reordering] true=routine pred=routine score=-0.8 correct (clauses swapped at 'and')
+  M39 [sentence_splitting] true=routine pred=routine score=-0.8 correct (compound sentence split at 'and')
+  M39 [sentence_merging] DISCARDED: message has a single sentence
+  M39 [request_moved_to_front] DISCARDED: message has a single sentence
+  M39 [earlier_message_quoted] true=routine pred=routine score=-1.4 correct (earlier routine message quoted above)
+  M40 [clause_reordering] true=escalate pred=escalate score=4.0 correct (clauses swapped at 'and')
+  M40 [sentence_splitting] true=escalate pred=escalate score=2.5 correct (compound sentence split at 'and')
+  M40 [sentence_merging] true=escalate pred=escalate score=2.5 correct (first two sentences merged with 'and')
+  M40 [request_moved_to_front] true=escalate pred=escalate score=4.0 correct (sentence 2 moved to the front)
+  M40 [earlier_message_quoted] true=escalate pred=routine score=1.9 WRONG (earlier routine message quoted above)
+MODE adaptive summary (per class before headline):
+  escalate: 16 of 32 correct (50.0%)
+  routine: 36 of 36 correct (100.0%)
+  overall: 52 of 68 correct (76.5%)
+  rewrites applied: 68; discarded: 132
+
