@@ -16,7 +16,7 @@ REQUIRED = ["README.md", "EXERCISE.md", "rehearsal_paper.md",
             "harbourlight_model/weights.json",
             "harbourlight_model/model_card.md",
             "data/generate_data.py", "data/PROVENANCE.md",
-            "data/heldout.csv",
+            "data/heldout.csv", "close_reading_worksheet.md",
             "reference/replication_report.md", "reference/log.txt",
             "reference/reference_run.txt"]
 
@@ -32,6 +32,14 @@ def main():
             py_compile.compile(str(p), doraise=True)
         except Exception as exc:
             errors.append(f"compile failed: {p.name}: {exc}")
+    ws = ROOT / "close_reading_worksheet.md"
+    if ws.exists():
+        wst = ws.read_text(encoding="utf-8")
+        for marker in ("Row 1", "Row 2", "Row 3", "Row 4",
+                       "written permission to test"):
+            if marker not in wst:
+                errors.append(
+                    f"close_reading_worksheet.md missing marker: {marker}")
     if errors:
         print("FAIL")
         for e in errors:
