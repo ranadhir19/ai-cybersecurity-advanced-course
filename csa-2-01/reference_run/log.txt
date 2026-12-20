@@ -1,0 +1,25 @@
+CSA 2.01 reference hunt — Marshgate lake
+sessions scored (hunt_week only; profiles from history rows): 15
+analyst budget (stated before the run): 5 sessions
+ranked list (score, session, account, reasons):
+1. score=7 VEND-104 vendor.maint — hour 23 outside the account's usual hours [10, 11] | host WS-07 not among the account's usual hosts ['VPN-GW'] | shares not in the account's usual set: payroll, dispatch, intake
+2. score=4 ENG-207 eng.ben — hour 2 outside the account's usual hours [8, 9] | host WS-09 not among the account's usual hosts ['WS-03', 'WS-04']
+3. score=4 SCAN-311 scanner.svc — hour 3 outside the account's usual hours [6, 7, 19] | shares not in the account's usual set: intake, dispatch
+4. score=2 S-035 ops.ana — hour 9 outside the account's usual hours [14, 15]
+5. score=2 S-036 eng.ben — hour 10 outside the account's usual hours [8, 9]
+6. score=2 S-039 vendor.maint — hour 12 outside the account's usual hours [10, 11]
+7. score=2 S-041 vendor.maint — hour 9 outside the account's usual hours [10, 11]
+8. score=2 S-042 scanner.svc — hour 18 outside the account's usual hours [6, 7, 19]
+9. score=0 S-033 ops.ana — no departure on hour, host or shares
+10. score=0 S-034 ops.ana — no departure on hour, host or shares
+11. score=0 S-037 eng.ben — no departure on hour, host or shares
+12. score=0 S-038 eng.ben — no departure on hour, host or shares
+13. score=0 S-040 vendor.maint — no departure on hour, host or shares
+14. score=0 S-043 scanner.svc — no departure on hour, host or shares
+15. score=0 S-044 scanner.svc — no departure on hour, host or shares
+reviewed at budget: 5
+findings in budget: 1
+dead ends in budget: 2
+precision at budget: 1 of 5 reviewed sessions became findings
+vendor session VEND-104 rank: 1
+handover: the finding session, its records and its dead ends go to the analyst; the hunt declares no incident

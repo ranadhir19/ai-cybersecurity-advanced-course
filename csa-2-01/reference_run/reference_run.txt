@@ -1,0 +1,15 @@
+CSA 2.01 Part 3 — reference run (production run, 2026-12-20)
+Commands:
+  python3 data/generate_data.py
+  python3 hunt.py --budget 5 --out reference_run/ranked.csv --log reference_run/log.txt
+  python3 validate.py
+Results (from the real run, log in reference_run/log.txt):
+  sessions in lake: 47 (32 history, 15 hunt_week scored)
+  top of ranking: VEND-104 score 7 (all three departures);
+  ENG-207 and SCAN-311 score 4 (the two planted dead ends)
+  precision at budget 5: 1 of 5 (1 finding, 2 dead ends, 2 routine)
+  vendor session VEND-104 rank: 1 of 15
+Note: the Part 1 narrative walks a hunt whose vendor session
+arrived third; this production run's ranking puts it first. The
+Part 3 script states the rule for exactly this case: the record
+reports where the session sits in the run that actually happened.
