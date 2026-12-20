@@ -18,7 +18,9 @@ REQUIRED = ["README.md", "EXERCISE.md", "rehearsal_paper.md",
             "data/generate_data.py", "data/PROVENANCE.md",
             "data/heldout.csv", "close_reading_worksheet.md",
             "reference/replication_report.md", "reference/log.txt",
-            "reference/reference_run.txt"]
+            "reference/reference_run.txt", "review_template.md",
+            "review_template_annotated.md",
+            "reference/reference_review.md"]
 
 
 def main():
@@ -40,6 +42,21 @@ def main():
             if marker not in wst:
                 errors.append(
                     f"close_reading_worksheet.md missing marker: {marker}")
+    for rel, markers in {
+        "review_template.md": ["Strengths", "Deciding question",
+                               "Minor points",
+                               "written permission to test"],
+        "review_template_annotated.md": ["Annotation", "Strengths",
+                                         "Deciding question"],
+        "reference/reference_review.md": ["90.0", "85.0", "55.0",
+                                          "Deciding question"],
+    }.items():
+        fp = ROOT / rel
+        if fp.exists():
+            ft = fp.read_text(encoding="utf-8")
+            for marker in markers:
+                if marker not in ft:
+                    errors.append(f"{rel} missing marker: {marker}")
     if errors:
         print("FAIL")
         for e in errors:
