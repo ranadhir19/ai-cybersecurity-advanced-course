@@ -1,0 +1,4 @@
+CSA 2.02 Part 3 reference run (production run, 2026-12-20)
+Commands: python3 data/generate_data.py; python3 detect.py; python3 harness.py
+Budget fixed before the run: 5 alerts.
+Results are read from detect_log.txt and log.txt in this folder.

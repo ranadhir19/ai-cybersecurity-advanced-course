@@ -1,0 +1,8 @@
+BUDGET fixed before the run: 5 alerts
+ALERTS raised by the pack: 5
+PRECISION at budget 5: 3 of 5
+FALSE POSITIVES within budget: E20, E25
+MISSES visible in labelled history: 2
+MISS E18 cause=mailbox field absent (delivery_pipeline)
+MISS E22 cause=mailbox field absent (delivery_pipeline)
+NOTE precision is priced only at the stated budget; recall is not claimed, because the labelled history is the provided sample, not the whole estate

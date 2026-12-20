@@ -1,0 +1,11 @@
+E03 INVISIBLE source=delivery_pipeline reason=mailbox field absent, detection cannot judge this read
+E05 ALERT reason=account svc-deliver read mailbox exec@fenwick.example at 2026-11-03T02:17 from host WS-DELIV-01 via mail_gateway; mailbox is outside the delivery set (deliveries@, invoices@); bytes_out=22100
+E08 INVISIBLE source=delivery_pipeline reason=mailbox field absent, detection cannot judge this read
+E09 ALERT reason=account svc-deliver read mailbox finance@fenwick.example at 2026-11-04T03:08 from host WS-DELIV-01 via mail_gateway; mailbox is outside the delivery set (deliveries@, invoices@); bytes_out=19800
+E14 ALERT reason=account svc-deliver read mailbox hr@fenwick.example at 2026-11-05T01:54 from host WS-DELIV-01 via mail_gateway; mailbox is outside the delivery set (deliveries@, invoices@); bytes_out=17400
+E18 INVISIBLE source=delivery_pipeline reason=mailbox field absent, detection cannot judge this read
+E20 ALERT reason=account svc-deliver read mailbox archive@fenwick.example at 2026-11-07T08:00 from host WS-DELIV-01 via mail_gateway; mailbox is outside the delivery set (deliveries@, invoices@); bytes_out=8600
+E22 INVISIBLE source=delivery_pipeline reason=mailbox field absent, detection cannot judge this read
+E25 ALERT reason=account svc-deliver read mailbox deliveries-backup@fenwick.example at 2026-11-09T08:05 from host WS-DELIV-01 via mail_gateway; mailbox is outside the delivery set (deliveries@, invoices@); bytes_out=7200
+E27 INVISIBLE source=delivery_pipeline reason=mailbox field absent, detection cannot judge this read
+TOTAL rows=28 alerts=5 invisible_svc_reads=5
