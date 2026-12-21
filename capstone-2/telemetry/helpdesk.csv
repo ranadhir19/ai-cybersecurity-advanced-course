@@ -1,0 +1,9 @@
+ticket_id,timestamp,requester,category,status
+HD-01,2026-11-02T09:00:00,a.patel,password-reset,closed
+HD-02,2026-11-02T10:00:00,j.okafor,printer,closed
+HD-03,2026-11-03T00:50:00,hd-admin,planned-maintenance-window,closed
+HD-04,2026-11-04T08:30:00,m.reid,mailbox-access-request,closed
+HD-05,2026-11-05T09:15:00,t.barnes,vpn,open
+HD-06,2026-11-06T08:00:00,l.chen,software-install,closed
+HD-07,2026-11-03T01:00:00,hd-admin,maintenance-ticket-for-overnight-patching,closed
+HD-08,2026-11-07T10:00:00,r.davis,password-reset,open

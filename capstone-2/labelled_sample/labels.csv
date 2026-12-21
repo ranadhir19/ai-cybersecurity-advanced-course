@@ -1,0 +1,13 @@
+alert_id,detection,event_ref,score,label
+A01,D1,SI-051,98,true_positive
+A02,D2,MB-034,95,true_positive
+A03,D1,SI-049,90,false_positive
+A04,D3,EP-026,88,true_positive
+A05,D2,MB-036,85,true_positive
+A06,D1,SI-053,80,true_positive
+A07,D2,MB-033,72,false_positive
+A08,D3,EP-025,68,false_positive
+A09,D1,SI-058,60,false_positive
+A10,D2,MB-038,55,true_positive
+A11,D3,EP-027,50,true_positive
+A12,D1,SI-057,40,false_positive

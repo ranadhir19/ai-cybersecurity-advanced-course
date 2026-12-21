@@ -1,0 +1,19 @@
+Branton Vale harness — decision log
+Analyst budget: 5 alerts (fixed)
+Labelled alerts ranked: 12
+Recall: NOT ESTIMABLE from the shipped labelled sample (labels cover legacy-rule alerts only).
+Ranking:
+1. A01 detection=D1 event=SI-051 score=98 label=true_positive inside_budget=yes
+2. A02 detection=D2 event=MB-034 score=95 label=true_positive inside_budget=yes
+3. A03 detection=D1 event=SI-049 score=90 label=false_positive inside_budget=yes
+4. A04 detection=D3 event=EP-026 score=88 label=true_positive inside_budget=yes
+5. A05 detection=D2 event=MB-036 score=85 label=true_positive inside_budget=yes
+6. A06 detection=D1 event=SI-053 score=80 label=true_positive inside_budget=no
+7. A07 detection=D2 event=MB-033 score=72 label=false_positive inside_budget=no
+8. A08 detection=D3 event=EP-025 score=68 label=false_positive inside_budget=no
+9. A09 detection=D1 event=SI-058 score=60 label=false_positive inside_budget=no
+10. A10 detection=D2 event=MB-038 score=55 label=true_positive inside_budget=no
+11. A11 detection=D3 event=EP-027 score=50 label=true_positive inside_budget=no
+12. A12 detection=D1 event=SI-057 score=40 label=false_positive inside_budget=no
+True positives inside budget: 4 of 5
+Precision at budget 5: 0.800 (4/5 = 80.0%)
