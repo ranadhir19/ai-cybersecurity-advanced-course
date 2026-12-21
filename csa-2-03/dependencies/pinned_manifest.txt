@@ -1,0 +1,2 @@
+# Pinned dependency manifest: name | version | sha256 | file
+textnorm | 1.0.0 | fc46f10d1150cce0d5bcf41314f9c0646e55f457afd2809719b8dc2569c8e931 | textnorm.py

@@ -1,0 +1,6 @@
+{
+  "algorithm": "HMAC-SHA256 (sandbox demo key)",
+  "artefact": "artefact.json",
+  "artefact_sha256": "48ac6b4b9f25b7da013b05c69cf1fccabb3e7bb1f2078d9cb2b1464d857ef794",
+  "signature": "0ad631b8c99b7ab47cf15a30940c20b8c2da27c1f3b1efdb13494e74d3ec20c1"
+}

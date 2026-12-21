@@ -1,0 +1,4 @@
+artefact: artefact.json
+artefact_sha256: 555eb3bb114fc889f970905a1dca35e0277180233bb544a3a31d9287025e1a4f
+hash check: FAIL (artefact differs from the signed copy)
+VERDICT: REFUSE — do not load

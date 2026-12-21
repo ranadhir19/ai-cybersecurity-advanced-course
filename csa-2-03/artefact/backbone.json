@@ -1,0 +1,10 @@
+{
+  "format": "json-weights-nonexec",
+  "origin": "course-authored synthetic backbone; a format and origin demonstration, not a pretrained model",
+  "weights": [
+    0.5,
+    -0.25,
+    0.125,
+    1.0
+  ]
+}

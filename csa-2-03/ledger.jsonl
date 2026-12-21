@@ -1,0 +1,4 @@
+{"entered": "0 rows", "left": "12 rows", "stage": "ingest", "versions": {"backbone_format": "json-weights-nonexec 1.0", "pipeline": "1.0.0", "textnorm": "1.0.0"}}
+{"entered": "12 rows", "left": "12 rows", "stage": "clean", "versions": {"backbone_format": "json-weights-nonexec 1.0", "pipeline": "1.0.0", "textnorm": "1.0.0"}}
+{"entered": "12 rows", "left": "1 artefact", "stage": "train", "versions": {"backbone_format": "json-weights-nonexec 1.0", "pipeline": "1.0.0", "textnorm": "1.0.0"}}
+{"entered": "1 artefact", "left": "artefact/artefact.json", "stage": "package", "versions": {"backbone_format": "json-weights-nonexec 1.0", "pipeline": "1.0.0", "textnorm": "1.0.0"}}

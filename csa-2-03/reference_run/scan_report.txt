@@ -1,0 +1,2 @@
+textnorm 1.0.0: pinned fc46f10d1150cce0... actual fc46f10d1150cce0... PASS
+SCAN VERDICT: PASS — pinned set matches the manifest

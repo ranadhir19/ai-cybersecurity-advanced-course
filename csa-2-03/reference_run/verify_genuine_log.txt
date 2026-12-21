@@ -1,0 +1,5 @@
+artefact: artefact.json
+artefact_sha256: 48ac6b4b9f25b7da013b05c69cf1fccabb3e7bb1f2078d9cb2b1464d857ef794
+hash check: PASS
+signature check: PASS
+VERDICT: PASS — may load

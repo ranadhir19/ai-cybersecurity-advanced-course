@@ -1,0 +1,15 @@
+CSA 2.03 Part 3 — reference run (production run, real outputs)
+
+Pipeline: 12 synthetic rows, centroids defect [0.8383, 0.775],
+pass [0.1617, 0.2383]; ledger stages ingest, clean, train,
+package with no gaps (reference_run/ledger.jsonl).
+Signing: artefact_sha256
+48ac6b4b9f25b7da013b05c69cf1fccabb3e7bb1f2078d9cb2b1464d857ef794
+(reference_run/sign_log.txt).
+Genuine artefact: hash PASS, signature PASS, verdict PASS — may
+load (reference_run/verify_genuine_log.txt).
+Tampered copy: one byte changed (a centroid value 0.1617 altered
+to 0.1619); hash FAIL, verdict REFUSE — do not load
+(reference_run/verify_tampered_log.txt, tampered/refusal_log.txt).
+Dependency scan: textnorm 1.0.0 pinned hash matches, scan verdict
+PASS (reference_run/scan_report.txt).
