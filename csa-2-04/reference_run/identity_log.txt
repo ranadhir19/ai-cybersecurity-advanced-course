@@ -1,0 +1,26 @@
+ISSUE intake-agent actions=read_intake target=intake-system expires=2027-06-20T00:00:00Z signature=d60d458e9d9a8a54...
+ISSUE records-agent actions=search_records target=records-system expires=2027-06-20T00:00:00Z signature=c5a94c81b9d8ad2e...
+ISSUE payments-agent actions=prepare_payment target=payments-system expires=2027-06-20T00:00:00Z signature=7077716e3477e57d...
+R1 identity=intake-agent action=read_intake target=intake-system
+R1 genuineness check: PASS
+R1 expiry check: PASS (expires 2027-06-20T00:00:00Z)
+R1 scope check: PASS (allowed actions: read_intake)
+R1 target binding check: PASS (identity target: intake-system)
+R1 VERDICT: ALLOW
+R2 identity=records-agent action=search_records target=records-system
+R2 genuineness check: PASS
+R2 expiry check: PASS (expires 2027-06-20T00:00:00Z)
+R2 scope check: PASS (allowed actions: search_records)
+R2 target binding check: PASS (identity target: records-system)
+R2 VERDICT: ALLOW
+R3 identity=payments-agent action=prepare_payment target=payments-system
+R3 genuineness check: PASS
+R3 expiry check: PASS (expires 2027-06-20T00:00:00Z)
+R3 scope check: PASS (allowed actions: prepare_payment)
+R3 target binding check: PASS (identity target: payments-system)
+R3 VERDICT: ALLOW
+R4-swapped identity=payments-agent action=search_records target=records-system
+R4-swapped genuineness check: PASS
+R4-swapped expiry check: PASS (expires 2027-06-20T00:00:00Z)
+R4-swapped scope check: FAIL (allowed actions: prepare_payment)
+R4-swapped VERDICT: REFUSE - requested action is outside the identity scope

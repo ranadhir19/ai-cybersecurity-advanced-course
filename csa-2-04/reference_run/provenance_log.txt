@@ -1,0 +1,11 @@
+CHECK intake_note.txt
+record: present (from intake_note.txt.prov.json), signature check: PASS
+file hash check: PASS (file matches the record)
+OUTCOME: CONSISTENT - record present and consistent
+CHECK records_summary_changed.txt
+record: present (from records_summary.txt.prov.json), signature check: PASS
+file hash check: FAIL (file differs from the record)
+OUTCOME: CHANGED SINCE RECORD - the file has changed since the record was written
+CHECK payments_memo.txt
+record: none present
+OUTCOME: UNKNOWN - no record present; absence of provenance is not evidence of forgery

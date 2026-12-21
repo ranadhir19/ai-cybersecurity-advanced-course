@@ -1,0 +1,34 @@
+CSA 2.04 Part 3 — reference run (production run, 2026-12-20)
+
+Commands run, in order, in this folder:
+  python3 identity.py
+  python3 provenance.py
+  python3 identity.py --swapped   (exit 1, refusal is the expected outcome)
+
+Identity outcomes (full log: identity_log.txt):
+- Three identities issued, one per fictional Harbourline Assist
+  agent, each with a unique name, a single allowed action, a single
+  named target system, and an expiry of 2027-06-20.
+- R1 intake-agent read_intake on intake-system: ALLOW (all checks pass).
+- R2 records-agent search_records on records-system: ALLOW.
+- R3 payments-agent prepare_payment on payments-system: ALLOW.
+- R4-swapped, the staged swapped-identity case (a records request
+  presented under the payments identity): REFUSE — the scope check
+  failed, because search_records is outside the payments identity's
+  allowed actions. The refusal proves the verifier enforces scope
+  and binding on this request; it does not prove the wider system
+  is safe. The swapped run's own log is in
+  swapped_identity_case/refusal_log.txt.
+
+Provenance outcomes (full log: provenance_log.txt):
+- intake_note.txt: CONSISTENT — record present, signature verifies,
+  file hash matches the record.
+- records_summary_changed.txt, checked against the original
+  records_summary record: CHANGED SINCE RECORD — signature verifies,
+  file hash no longer matches.
+- payments_memo.txt: UNKNOWN — no record present; absence of
+  provenance is not evidence of forgery, and the checker does not
+  claim otherwise.
+
+No outcome in this file was asserted before the run; every outcome
+above is read from the run's own logs.

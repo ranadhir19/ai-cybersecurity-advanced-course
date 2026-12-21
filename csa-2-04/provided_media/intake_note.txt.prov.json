@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-12-20T00:00:00Z",
+  "creator": "Harbourline Assist course sandbox (fictional, course-created)",
+  "file": "intake_note.txt",
+  "file_sha256": "8b843a22dd6da6601c7e24e7d217648ed156c1c811c005454d4dd4f321fd732b",
+  "signature": "8bf8d537f10aeff1ef938a6438e0d3135ce6de956be1947b382b78e407fa650f",
+  "steps": [
+    "created in the course sandbox",
+    "no external processing"
+  ]
+}

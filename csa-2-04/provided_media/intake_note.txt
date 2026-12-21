@@ -1,0 +1,4 @@
+Harbourline Assist — intake note (fictional, course-created)
+Case: a resident reports a missed refuse collection on Elm Row.
+Intake channel: web form. No personal data beyond the case itself.
+Next step: hand the case to the records agent for a history search.
