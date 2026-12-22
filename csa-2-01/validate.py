@@ -12,6 +12,7 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent
 REQUIRED = ["README.md", "EXERCISE.md", "hunt.py",
+            "alderwick_brief.md", "exercise_part4.md",
             "hunt_record_template.md", "delegation_table.md",
             "data/generate_data.py", "data/PROVENANCE.md",
             "data/sessions.csv",
@@ -35,6 +36,11 @@ def main():
         "EXERCISE.md": ["written permission to test"],
         "delegation_table.md": ["Never delegable",
                                 "written permission to test"],
+        "alderwick_brief.md": ["written permission to test",
+                               "does NOT exist", "visibility request"],
+        "exercise_part4.md": ["written permission to test",
+                              "visibility request", "7 of 10",
+                              "Part 1"],
         "reference_run/hunt_record.md": ["1 of 5", "VEND-104",
                                          "DEAD END"],
     }.items():

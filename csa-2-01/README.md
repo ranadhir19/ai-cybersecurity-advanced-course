@@ -23,6 +23,14 @@ Contents:
   dead-end log, precision-at-budget statement and handover note.
 - delegation_table.md — the Part 2 delegation table, blank and
   completed for the Marshgate hunt.
+- alderwick_brief.md — Artefact 2.01-D: the Alderwick Mutual
+  environment brief for the Part 4 exercise (fictional insurer:
+  systems, two service accounts, which telemetry exists and which
+  does not, stated plainly).
+- exercise_part4.md — the Part 4 exercise: three falsifiable
+  hypotheses for Alderwick, telemetry named by record and field,
+  kill criteria stated before the hunt, the visibility-request
+  rule, and the rubric (4/3/3 of 10, pass 7 of 10).
 - reference_run/ — the production run's ranked list, completed hunt
   record and log, with the run's real numbers.
 - validate.py — the folder harness. Run it before trusting the
