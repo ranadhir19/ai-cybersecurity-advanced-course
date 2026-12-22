@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="100%" fill="#fcfcf8"/>
+<text x="40" y="60" font-family="sans-serif" font-size="30" font-weight="bold" fill="#202428">Figure 3 - The false-action ledger, with the automation-bias card</text>
+<rect x="40" y="100" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="132" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">ACTION TAKEN</text>
+<text x="60" y="160" font-family="sans-serif" font-size="20" fill="#202428">What the agent did - isolating a host, disabling an account, closing a ticket</text>
+<rect x="40" y="190" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="222" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">EVIDENCE</text>
+<text x="60" y="250" font-family="sans-serif" font-size="20" fill="#202428">On what evidence the action was taken</text>
+<rect x="40" y="280" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="312" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">HUMAN APPROVAL</text>
+<text x="60" y="340" font-family="sans-serif" font-size="20" fill="#202428">Whether a human approved the action</text>
+<rect x="40" y="370" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="402" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">COST WHEN WRONG</text>
+<text x="60" y="430" font-family="sans-serif" font-size="20" fill="#202428">What the action cost when it was wrong - errors land on people doing legitimate work</text>
+<rect x="40" y="460" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="492" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">AUTOMATION BIAS</text>
+<text x="60" y="520" font-family="sans-serif" font-size="20" fill="#202428">The analyst who stops checking because the drafts are usually right - measured in Part 3, not merely warned about</text>
+<text x="40" y="580" font-family="sans-serif" font-size="20" fill="#bc261e">No agent is graded on flags alone.</text>
+</svg>

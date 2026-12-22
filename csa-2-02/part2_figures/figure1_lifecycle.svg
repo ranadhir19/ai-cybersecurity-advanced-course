@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="100%" fill="#fcfcf8"/>
+<text x="40" y="60" font-family="sans-serif" font-size="30" font-weight="bold" fill="#202428">Figure 1 - One detection's life, with its evidence</text>
+<rect x="40" y="100" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="132" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">1 - BIRTH</text>
+<text x="60" y="160" font-family="sans-serif" font-size="20" fill="#202428">Evidence: review record - draft written with model assistance, reviewed by a human who can reject it</text>
+<rect x="40" y="190" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="222" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">2 - EVALUATION</text>
+<text x="60" y="250" font-family="sans-serif" font-size="20" fill="#202428">Evidence: replay verdict - draft replayed against provided history, alerts judged before it goes live</text>
+<rect x="40" y="280" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="312" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">3 - DEPLOYMENT</text>
+<text x="60" y="340" font-family="sans-serif" font-size="20" fill="#202428">Evidence: false positives priced in analyst minutes at a fixed analyst budget</text>
+<rect x="40" y="370" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="402" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">4 - DRIFT</text>
+<text x="60" y="430" font-family="sans-serif" font-size="20" fill="#202428">Evidence: drift watch - the environment moves, the adversary moves, accuracy quietly rots</text>
+<rect x="40" y="460" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="492" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">5 - RETIREMENT</text>
+<text x="60" y="520" font-family="sans-serif" font-size="20" fill="#202428">Evidence: retirement decision, recorded - never left running because nobody owned its ending</text>
+<text x="40" y="580" font-family="sans-serif" font-size="20" fill="#bc261e">No detection ships without its lifecycle evidence.</text>
+</svg>

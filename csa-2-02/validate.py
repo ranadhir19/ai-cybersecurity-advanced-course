@@ -9,7 +9,8 @@ REQUIRED = ["README.md","EXERCISE.md","detect.py","harness.py",
  "bias_pack/README.md","bias_pack/summaries.md","bias_pack/ANSWER_KEY_SEALED.md",
  "reference_run/alerts.csv","reference_run/detect_log.txt","reference_run/log.txt",
  "reference_run/reference_run.txt",
- "part1_log_summary.md","part1_lifecycle_card.md"]
+ "part1_log_summary.md","part1_lifecycle_card.md",
+ "part2_figures/README.md","part2_figures/figure1_lifecycle.svg","part2_figures/figure2_visibility_stack.svg","part2_figures/figure3_false_action_ledger.svg"]
 def main():
     errors = []
     for rel in REQUIRED:
@@ -25,6 +26,8 @@ def main():
         "data/PROVENANCE.md": ["absent", "written permission to test"],
         "part1_log_summary.md": ["written permission to test","named as absent"],
         "part1_lifecycle_card.md": ["written permission to test","Retirement"],
+        "part2_figures/README.md": ["written permission to test","mailbox field dropped in normalisation"],
+        "part2_figures/figure2_visibility_stack.svg": ["mailbox field dropped in normalisation"],
         "bias_pack/ANSWER_KEY_SEALED.md": ["INVENTED FIELD","SWAPPED ACCOUNT","UNSUPPORTED FINDING"],
         "reference_run/log.txt": ["PRECISION at budget 5: 3 of 5","MISS E18","MISS E22"],
     }.items():

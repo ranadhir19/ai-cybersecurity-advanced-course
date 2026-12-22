@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590">
+<rect width="1200" height="100%" fill="#fcfcf8"/>
+<text x="40" y="60" font-family="sans-serif" font-size="30" font-weight="bold" fill="#202428">Figure 2 - The visibility stack, failure pinned to its layer</text>
+<rect x="40" y="100" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="132" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">SOURCES</text>
+<text x="60" y="160" font-family="sans-serif" font-size="20" fill="#202428">The systems that emit records</text>
+<rect x="40" y="190" width="1120" height="76" rx="10" fill="#ffece6" stroke="#bc261e" stroke-width="3"/>
+<text x="60" y="222" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">PIPELINE</text>
+<text x="60" y="250" font-family="sans-serif" font-size="20" fill="#202428">Ingestion, normalisation, retention - PIN: mailbox field dropped in normalisation; the model never saw the event</text>
+<rect x="40" y="280" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="312" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">MODEL</text>
+<text x="60" y="340" font-family="sans-serif" font-size="20" fill="#202428">The detection model - it sees only what the pipeline delivers</text>
+<rect x="40" y="370" width="1120" height="76" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="402" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2152a6">ANALYST</text>
+<text x="60" y="430" font-family="sans-serif" font-size="20" fill="#202428">The human who judges the alerts</text>
+<text x="40" y="490" font-family="sans-serif" font-size="20" fill="#bc261e">Pin every failure to its layer before you prescribe.</text>
+</svg>

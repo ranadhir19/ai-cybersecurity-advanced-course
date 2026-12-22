@@ -12,6 +12,10 @@ Contents:
   Part 1 artefacts (2.02-A and 2.02-B): the log summary naming
   the deliberately absent fields, and the five-station
   lifecycle card with the evidence each station must produce.
+- part2_figures/ — the Part 2 artefact (2.02-C): the three
+  board diagrams from the Whiteboard lesson (lifecycle with its
+  evidence, visibility stack with the failure pinned in the
+  pipeline layer, false-action ledger) as reference figures.
 - data/ — the generated Fenwick Harbourside log set (28 rows, two
   sources) with PROVENANCE.md naming the deliberately absent
   mailbox field on the delivery_pipeline source, and labels.csv,
