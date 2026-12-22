@@ -8,7 +8,8 @@ REQUIRED = ["README.md","EXERCISE.md","detect.py","harness.py",
  "data/generate_data.py","data/PROVENANCE.md","data/logs.csv","data/labels.csv",
  "bias_pack/README.md","bias_pack/summaries.md","bias_pack/ANSWER_KEY_SEALED.md",
  "reference_run/alerts.csv","reference_run/detect_log.txt","reference_run/log.txt",
- "reference_run/reference_run.txt"]
+ "reference_run/reference_run.txt",
+ "part1_log_summary.md","part1_lifecycle_card.md"]
 def main():
     errors = []
     for rel in REQUIRED:
@@ -22,6 +23,8 @@ def main():
         "README.md": ["written permission to test"],
         "EXERCISE.md": ["written permission to test"],
         "data/PROVENANCE.md": ["absent", "written permission to test"],
+        "part1_log_summary.md": ["written permission to test","named as absent"],
+        "part1_lifecycle_card.md": ["written permission to test","Retirement"],
         "bias_pack/ANSWER_KEY_SEALED.md": ["INVENTED FIELD","SWAPPED ACCOUNT","UNSUPPORTED FINDING"],
         "reference_run/log.txt": ["PRECISION at budget 5: 3 of 5","MISS E18","MISS E22"],
     }.items():

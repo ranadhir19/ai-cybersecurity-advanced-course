@@ -8,6 +8,10 @@ synthetic logs in the sandbox only. Only test systems you own, or
 systems you hold written permission to test.
 
 Contents:
+- part1_log_summary.md and part1_lifecycle_card.md — the
+  Part 1 artefacts (2.02-A and 2.02-B): the log summary naming
+  the deliberately absent fields, and the five-station
+  lifecycle card with the evidence each station must produce.
 - data/ — the generated Fenwick Harbourside log set (28 rows, two
   sources) with PROVENANCE.md naming the deliberately absent
   mailbox field on the delivery_pipeline source, and labels.csv,
