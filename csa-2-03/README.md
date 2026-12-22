@@ -36,6 +36,8 @@ Contents:
   every filmed outcome can be recomputed.
 - part1_figures/ — Artefacts 2.03-A (the Ternwick pipeline map)
   and 2.03-B (the three-assets card) for Part 1.
+- part2_figures/ — Artefact 2.03-C (the provenance chain with its
+  seals, and the three-assets three-controls table) for Part 2.
 - validate.py — completeness, compilation, negative tests, and
   an exact re-run check.
 

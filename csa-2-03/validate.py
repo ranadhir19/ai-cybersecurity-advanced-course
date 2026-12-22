@@ -19,7 +19,9 @@ REQUIRED = ["README.md", "EXERCISE.md", "PROVENANCE.md", "pipeline.py",
  "reference_run/verify_tampered_log.txt",
  "reference_run/scan_report.txt", "reference_run/reference_run.txt",
  "part1_figures/README.md", "part1_figures/figure1_pipeline_map.svg",
- "part1_figures/figure2_three_assets.svg"]
+ "part1_figures/figure2_three_assets.svg",
+ "part2_figures/README.md", "part2_figures/figure1_provenance_chain.svg",
+ "part2_figures/figure2_three_assets_controls.svg"]
 def main():
     errors = []
     for rel in REQUIRED:
@@ -42,6 +44,9 @@ def main():
         "part1_figures/README.md": ["written permission to test", "2.03-A", "2.03-B"],
         "part1_figures/figure1_pipeline_map.svg": ["Ternwick pipeline map", "how would I know if it changed"],
         "part1_figures/figure2_three_assets.svg": ["three-assets card", "ACCESS KEYS"],
+        "part2_figures/README.md": ["written permission to test", "2.03-C"],
+        "part2_figures/figure1_provenance_chain.svg": ["provenance chain with its seals", "cannot prove"],
+        "part2_figures/figure2_three_assets_controls.svg": ["Three assets, three controls", "key-management failure"],
     }.items():
         fp = ROOT / rel
         if fp.exists():
