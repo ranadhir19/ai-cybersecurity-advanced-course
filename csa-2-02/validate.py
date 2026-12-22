@@ -10,7 +10,8 @@ REQUIRED = ["README.md","EXERCISE.md","detect.py","harness.py",
  "reference_run/alerts.csv","reference_run/detect_log.txt","reference_run/log.txt",
  "reference_run/reference_run.txt",
  "part1_log_summary.md","part1_lifecycle_card.md",
- "part2_figures/README.md","part2_figures/figure1_lifecycle.svg","part2_figures/figure2_visibility_stack.svg","part2_figures/figure3_false_action_ledger.svg"]
+ "part2_figures/README.md","part2_figures/figure1_lifecycle.svg","part2_figures/figure2_visibility_stack.svg","part2_figures/figure3_false_action_ledger.svg",
+ "part4_artefacts/README.md","part4_artefacts/performance_record.md","part4_artefacts/onepipe_argument.md"]
 def main():
     errors = []
     for rel in REQUIRED:
@@ -30,6 +31,9 @@ def main():
         "part2_figures/figure2_visibility_stack.svg": ["mailbox field dropped in normalisation"],
         "bias_pack/ANSWER_KEY_SEALED.md": ["INVENTED FIELD","SWAPPED ACCOUNT","UNSUPPORTED FINDING"],
         "reference_run/log.txt": ["PRECISION at budget 5: 3 of 5","MISS E18","MISS E22"],
+        "part4_artefacts/README.md": ["written permission to test","Pass mark 7 of 10"],
+        "part4_artefacts/performance_record.md": ["written permission to test","new scanning service","Mail gateway replaced","normalisation update","model version pinned"],
+        "part4_artefacts/onepipe_argument.md": ["written permission to test","genuine strengths and","genuine overreach"],
     }.items():
         fp = ROOT/rel
         if fp.exists():

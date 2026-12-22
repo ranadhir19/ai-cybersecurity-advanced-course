@@ -1,6 +1,6 @@
 # CSA 2.02 — Detection Engineering with Foundation Models
 
-Companion folder for CSA 2.02 Part 3 (Coding Session), Advanced AI
+Companion folder for CSA 2.02 (Parts 1 to 4), Advanced AI
 and Cybersecurity — The Complete Course.
 
 Lab model, stated first: everything here runs on provided
@@ -31,6 +31,9 @@ Contents:
   wrong, with a sealed answer key; judge before opening the key.
 - reference_run/ — the production run's alerts and full logs, so
   every filmed number can be recomputed.
+- part4_artefacts/ — the Part 4 artefacts (2.02-D and 2.02-E):
+  the Fenwick detection's six-month performance record and the
+  Onepipe unified-pipeline argument, for the Tutorial exercise.
 - validate.py — completeness, compilation, a negative test, and an
   exact re-run check.
 
