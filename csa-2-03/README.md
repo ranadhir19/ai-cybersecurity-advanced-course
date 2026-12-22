@@ -34,6 +34,8 @@ Contents:
   change, sandboxed execution with no public network route.
 - reference_run/ — the production run's ledger and logs, so
   every filmed outcome can be recomputed.
+- part1_figures/ — Artefacts 2.03-A (the Ternwick pipeline map)
+  and 2.03-B (the three-assets card) for Part 1.
 - validate.py — completeness, compilation, negative tests, and
   an exact re-run check.
 

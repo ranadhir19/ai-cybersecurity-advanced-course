@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="100%" fill="#fcfcf8"/>
+<text x="40" y="60" font-family="sans-serif" font-size="30" font-weight="bold" fill="#202428">Figure 1 - The Ternwick pipeline map, eight stations</text>
+<text x="40" y="88" font-family="sans-serif" font-size="19" fill="#5a6068">Every arrow is a hand-off. Provenance note: provided pipeline data and dependencies, sandbox only.</text>
+<rect x="40" y="100" width="1120" height="62" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="126" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2152a6">1 - FLOOR CAPTURE</text>
+<text x="60" y="150" font-family="sans-serif" font-size="19" fill="#202428">Photographs and sensor logs from the factory floor</text>
+<text x="880" y="126" font-family="sans-serif" font-size="16" fill="#a67c00">Q1: who handed this over?</text>
+<text x="880" y="150" font-family="sans-serif" font-size="16" fill="#a67c00">Q2: how would I know if it changed?</text>
+<rect x="40" y="172" width="1120" height="62" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="198" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2152a6">2 - OUTSIDE LABELLING</text>
+<text x="60" y="222" font-family="sans-serif" font-size="19" fill="#202428">An outside labeller annotates the captured material</text>
+<text x="880" y="198" font-family="sans-serif" font-size="16" fill="#a67c00">Q1: who handed this over?</text>
+<text x="880" y="222" font-family="sans-serif" font-size="16" fill="#a67c00">Q2: how would I know if it changed?</text>
+<rect x="40" y="244" width="1120" height="62" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="270" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2152a6">3 - DATA ASSEMBLY</text>
+<text x="60" y="294" font-family="sans-serif" font-size="19" fill="#202428">Internal records mixed with a public hub dataset</text>
+<text x="880" y="270" font-family="sans-serif" font-size="16" fill="#a67c00">Q1: who handed this over?</text>
+<text x="880" y="294" font-family="sans-serif" font-size="16" fill="#a67c00">Q2: how would I know if it changed?</text>
+<rect x="40" y="316" width="1120" height="62" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="342" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2152a6">4 - DEPENDENCY AND BACKBONE PULL</text>
+<text x="60" y="366" font-family="sans-serif" font-size="19" fill="#202428">Libraries and a pretrained backbone pulled from public sources</text>
+<text x="880" y="342" font-family="sans-serif" font-size="16" fill="#a67c00">Q1: who handed this over?</text>
+<text x="880" y="366" font-family="sans-serif" font-size="16" fill="#a67c00">Q2: how would I know if it changed?</text>
+<rect x="40" y="388" width="1120" height="62" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="414" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2152a6">5 - TRAINING RUN</text>
+<text x="60" y="438" font-family="sans-serif" font-size="19" fill="#202428">A training run produces the weights</text>
+<text x="880" y="414" font-family="sans-serif" font-size="16" fill="#a67c00">Q1: who handed this over?</text>
+<text x="880" y="438" font-family="sans-serif" font-size="16" fill="#a67c00">Q2: how would I know if it changed?</text>
+<rect x="40" y="460" width="1120" height="62" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="486" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2152a6">6 - EVALUATION</text>
+<text x="60" y="510" font-family="sans-serif" font-size="19" fill="#202428">Evaluation blesses the weights before packaging</text>
+<text x="880" y="486" font-family="sans-serif" font-size="16" fill="#a67c00">Q1: who handed this over?</text>
+<text x="880" y="510" font-family="sans-serif" font-size="16" fill="#a67c00">Q2: how would I know if it changed?</text>
+<rect x="40" y="532" width="1120" height="62" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="558" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2152a6">7 - PACKAGING</text>
+<text x="60" y="582" font-family="sans-serif" font-size="19" fill="#202428">Weights wrapped for the inspection stations</text>
+<text x="880" y="558" font-family="sans-serif" font-size="16" fill="#a67c00">Q1: who handed this over?</text>
+<text x="880" y="582" font-family="sans-serif" font-size="16" fill="#a67c00">Q2: how would I know if it changed?</text>
+<rect x="40" y="604" width="1120" height="62" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="630" font-family="sans-serif" font-size="21" font-weight="bold" fill="#2152a6">8 - DEPLOYMENT</text>
+<text x="60" y="654" font-family="sans-serif" font-size="19" fill="#202428">Deployed to inspection stations on the floor</text>
+<text x="880" y="630" font-family="sans-serif" font-size="16" fill="#a67c00">Q1: who handed this over?</text>
+<text x="880" y="654" font-family="sans-serif" font-size="16" fill="#a67c00">Q2: how would I know if it changed?</text>
+</svg>
