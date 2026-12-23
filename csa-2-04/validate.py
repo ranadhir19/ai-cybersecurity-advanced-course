@@ -8,6 +8,10 @@ whose logs must match the reference logs exactly."""
 import pathlib, py_compile, shutil, subprocess, sys, tempfile
 ROOT = pathlib.Path(__file__).resolve().parent
 REQUIRED = ["README.md", "EXERCISE.md", "identity.py", "provenance.py",
+ "part1_figures/README.md", "part1_figures/figure1_two_questions.svg",
+ "part1_figures/figure2_harbourline_incidents.svg",
+ "part2_figures/README.md", "part2_figures/figure1_tiering_diagram.svg",
+ "part2_figures/figure2_two_machineries.svg",
  "provided_media/PROVENANCE.md", "provided_media/intake_note.txt",
  "provided_media/intake_note.txt.prov.json", "provided_media/records_summary.txt",
  "provided_media/records_summary.txt.prov.json", "provided_media/records_summary_changed.txt",
@@ -27,6 +31,12 @@ def main():
         except Exception as exc: errors.append(f"compile failed: {p.name}: {exc}")
     for rel, markers in {
         "README.md": ["written permission to test", "unknown, never as false"],
+        "part1_figures/README.md": ["written permission to test", "Artefact 2.04-A", "Artefact 2.04-B"],
+        "part1_figures/figure1_two_questions.svg": ["WHO MADE THIS, AND MAY IT ACT", "IS THIS OUTPUT REAL"],
+        "part1_figures/figure2_harbourline_incidents.svg": ["THE BORROWED NAME", "THE IDENTITY STORE IS THE PRIZE"],
+        "part2_figures/README.md": ["written permission to test", "Artefact 2.04-C"],
+        "part2_figures/figure1_tiering_diagram.svg": ["NO DOWNWARD LOGON", "TIER 0"],
+        "part2_figures/figure2_two_machineries.svg": ["THE LIMITS STRIP", "fragile hint only"],
         "EXERCISE.md": ["permission to test", "one scope widened"],
         "provided_media/PROVENANCE.md": ["synthetic and course-created", "not evidence of forgery"],
         "swapped_identity_case/refusal_log.txt": ["scope check: FAIL", "VERDICT: REFUSE"],

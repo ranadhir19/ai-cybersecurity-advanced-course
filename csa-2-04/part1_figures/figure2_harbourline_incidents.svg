@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510">
+<rect width="1200" height="100%" fill="#fcfcf8"/>
+<text x="40" y="60" font-family="sans-serif" font-size="30" font-weight="bold" fill="#202428">Figure 2 - Harbourline Assist: one shared badge, three incidents (Artefact 2.04-B)</text>
+<text x="40" y="90" font-family="sans-serif" font-size="19" fill="#5a6068">Three fictional agents - intake, records, payments - sharing one broad identity badge. Fictional, course-original, sandbox only.</text>
+<rect x="40" y="120" width="1120" height="110" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="158" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2152a6">INCIDENT ONE - THE BORROWED NAME</text>
+<text x="60" y="188" font-family="sans-serif" font-size="19" fill="#202428">The records agent acts with the payments agent's permissions because both were given the same</text>
+<text x="60" y="212" font-family="sans-serif" font-size="19" fill="#202428">broad identity. Identity that is shared is not identity at all.</text>
+<rect x="40" y="250" width="1120" height="110" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="288" font-family="sans-serif" font-size="24" font-weight="bold" fill="#a67c00">INCIDENT TWO - THE REAL RECORDING THAT STILL MISLED</text>
+<text x="60" y="318" font-family="sans-serif" font-size="19" fill="#202428">A clip's provenance record shows capture and no editing, but cannot show the words were spoken</text>
+<text x="60" y="342" font-family="sans-serif" font-size="19" fill="#202428">for the claimed purpose. The file was authentic; the claim was not established.</text>
+<rect x="40" y="380" width="1120" height="110" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="418" font-family="sans-serif" font-size="24" font-weight="bold" fill="#b8261e">INCIDENT THREE - THE IDENTITY STORE IS THE PRIZE</text>
+<text x="60" y="448" font-family="sans-serif" font-size="19" fill="#202428">An intrusion that began as a minor foothold ends at the identity store, the directory that</text>
+<text x="60" y="472" font-family="sans-serif" font-size="19" fill="#202428">decides who everyone is. Whoever controls it can mint trust.</text>
+</svg>

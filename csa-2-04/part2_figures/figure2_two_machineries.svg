@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<rect width="1200" height="100%" fill="#fcfcf8"/>
+<text x="40" y="55" font-family="sans-serif" font-size="30" font-weight="bold" fill="#202428">Figure 2 - Two questions, two machineries (Artefact 2.04-C)</text>
+<text x="40" y="85" font-family="sans-serif" font-size="19" fill="#5a6068">Each column must stand on its own evidence.</text>
+<rect x="40" y="110" width="545" height="260" rx="10" fill="#f4f0e2" stroke="#a67c00" stroke-width="3"/>
+<text x="60" y="148" font-family="sans-serif" font-size="23" font-weight="bold" fill="#a67c00">IDENTITY - WHO MADE THIS,</text>
+<text x="60" y="180" font-family="sans-serif" font-size="23" font-weight="bold" fill="#a67c00">AND MAY IT ACT?</text>
+<text x="60" y="218" font-family="sans-serif" font-size="19" fill="#202428">Accounts for people; scoped workload</text>
+<text x="60" y="246" font-family="sans-serif" font-size="19" fill="#202428">identities for models and agents, each</text>
+<text x="60" y="274" font-family="sans-serif" font-size="19" fill="#202428">with permissions, an expiry, and a</text>
+<text x="60" y="302" font-family="sans-serif" font-size="19" fill="#202428">record of actions taken.</text>
+<rect x="615" y="110" width="545" height="260" rx="10" fill="#ffffff" stroke="#2152a6" stroke-width="3"/>
+<text x="635" y="148" font-family="sans-serif" font-size="23" font-weight="bold" fill="#2152a6">PROVENANCE - IS THIS</text>
+<text x="635" y="180" font-family="sans-serif" font-size="23" font-weight="bold" fill="#2152a6">OUTPUT REAL?</text>
+<text x="635" y="218" font-family="sans-serif" font-size="19" fill="#202428">A signed record of where a content item</text>
+<text x="635" y="246" font-family="sans-serif" font-size="19" fill="#202428">originated and what was done to it,</text>
+<text x="635" y="274" font-family="sans-serif" font-size="19" fill="#202428">checked at the point of use. Watermark:</text>
+<text x="635" y="302" font-family="sans-serif" font-size="19" fill="#202428">a fragile hint only, never as proof.</text>
+<rect x="40" y="390" width="1120" height="140" rx="10" fill="#ffece6" stroke="#bc261e" stroke-width="3"/>
+<text x="60" y="428" font-family="sans-serif" font-size="22" font-weight="bold" fill="#bc261e">THE LIMITS STRIP</text>
+<text x="60" y="462" font-family="sans-serif" font-size="19" fill="#202428">Provenance proves history, not meaning. A watermark can be removed, degraded or absent, and its absence proves nothing either.</text>
+<text x="60" y="492" font-family="sans-serif" font-size="19" fill="#202428">A workload identity proves which workload acted, not that its action was wise or authorised by a human in that instance.</text>
+</svg>

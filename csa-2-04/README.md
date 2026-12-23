@@ -9,6 +9,15 @@ written permission to test. Nothing here contacts a real directory,
 a real identity provider, or any real media.
 
 Contents:
+- part2_figures/ — the Part 2 (Whiteboard) boards:
+  Artefact 2.04-C, the completed tiering diagram with each
+  control pinned to its path, and the two-machineries board
+  with its limits strip.
+- part1_figures/ — the Part 1 (Learning Session) figures:
+  Artefact 2.04-A, the two-questions card (identity versus content,
+  each question's machinery named), and Artefact 2.04-B, the
+  Harbourline Assist shared-identity diagram with the three
+  composite incident summaries.
 - identity.py — a plain issuer and verifier. It issues one scoped
   workload identity per fictional Harbourline Assist agent (unique
   name, allowed actions, single named target system, expiry) and

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<rect width="1200" height="100%" fill="#fcfcf8"/>
+<text x="40" y="60" font-family="sans-serif" font-size="30" font-weight="bold" fill="#202428">Figure 1 - Two questions, two machineries (Artefact 2.04-A)</text>
+<text x="40" y="90" font-family="sans-serif" font-size="19" fill="#5a6068">Keep them separate: a control built for one proves almost nothing about the other.</text>
+<rect x="40" y="120" width="1120" height="110" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="158" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2152a6">QUESTION 1 - WHO MADE THIS, AND MAY IT ACT? (IDENTITY)</text>
+<text x="60" y="188" font-family="sans-serif" font-size="19" fill="#202428">About a person, a workload, or an agent, and what that actor is permitted to do. Machinery:</text>
+<text x="60" y="212" font-family="sans-serif" font-size="19" fill="#202428">workload identity, scoped permissions, authentication and authorisation checks.</text>
+<rect x="40" y="250" width="1120" height="110" rx="10" fill="#ffffff" stroke="#202428" stroke-width="3"/>
+<text x="60" y="288" font-family="sans-serif" font-size="24" font-weight="bold" fill="#a67c00">QUESTION 2 - IS THIS OUTPUT REAL? (CONTENT)</text>
+<text x="60" y="318" font-family="sans-serif" font-size="19" fill="#202428">About a document, an image, a recording: where it came from and whether it changed on the way.</text>
+<text x="60" y="342" font-family="sans-serif" font-size="19" fill="#202428">Machinery: provenance records, signatures and consistency checks. Provenance proves history,</text>
+</svg>
