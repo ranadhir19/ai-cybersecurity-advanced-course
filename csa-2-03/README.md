@@ -38,6 +38,8 @@ Contents:
   and 2.03-B (the three-assets card) for Part 1.
 - part2_figures/ — Artefact 2.03-C (the provenance chain with its
   seals, and the three-assets three-controls table) for Part 2.
+- part4_exercise/ — Artefact 2.03-D (the Larkspur pipeline paper
+  specimen and the threat-model template) for Part 4.
 - validate.py — completeness, compilation, negative tests, and
   an exact re-run check.
 

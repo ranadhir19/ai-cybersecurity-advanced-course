@@ -21,7 +21,9 @@ REQUIRED = ["README.md", "EXERCISE.md", "PROVENANCE.md", "pipeline.py",
  "part1_figures/README.md", "part1_figures/figure1_pipeline_map.svg",
  "part1_figures/figure2_three_assets.svg",
  "part2_figures/README.md", "part2_figures/figure1_provenance_chain.svg",
- "part2_figures/figure2_three_assets_controls.svg"]
+ "part2_figures/figure2_three_assets_controls.svg",
+ "part4_exercise/README.md", "part4_exercise/larkspur_specimen.md",
+ "part4_exercise/threat_model_template.md"]
 def main():
     errors = []
     for rel in REQUIRED:
@@ -47,6 +49,9 @@ def main():
         "part2_figures/README.md": ["written permission to test", "2.03-C"],
         "part2_figures/figure1_provenance_chain.svg": ["provenance chain with its seals", "cannot prove"],
         "part2_figures/figure2_three_assets_controls.svg": ["Three assets, three controls", "key-management failure"],
+        "part4_exercise/README.md": ["written permission to test", "2.03-D", "assets separated"],
+        "part4_exercise/larkspur_specimen.md": ["Artefact 2.03-D", "written permission to test", "broad download rights", "monthly in arrears"],
+        "part4_exercise/threat_model_template.md": ["Walk 1", "Walk 2", "Walk 3", "Residual path"],
     }.items():
         fp = ROOT / rel
         if fp.exists():
