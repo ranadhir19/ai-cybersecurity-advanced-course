@@ -1,0 +1,16 @@
+Northmere Housing — incident-report template check
+Template checked field by field against the provided sample
+incident record. A field no record can fill is a logging gap
+and is registered as debt; it is never filled by invention.
+
+Sample incident: A supplier invoice carried bank details that did not match the work order; the invoice agent prepared the payment and a human approver stopped it at review.
+
+- what happened: filled from the agent decision log — FILLABLE
+- when it happened: filled from the agent decision log timestamps — FILLABLE
+- which system and version: filled from the deployment record — FILLABLE
+- which inputs were read: filled from the input capture log — FILLABLE
+- what actions followed: filled from the agent decision log — FILLABLE
+- who approved the last supplier-detail change: filled from the approval log for supplier-detail changes — NOT FILLABLE
+- who was told, and when: filled from the notification log — NOT FILLABLE
+
+fillable=5 not_fillable=2 total=7

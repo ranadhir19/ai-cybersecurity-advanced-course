@@ -1,0 +1,8 @@
+CSA 3.02 governance pack — reference build summary
+systems_mapped=3
+debt_total=7
+debt_undocumented_change=2
+debt_stale_measurement=1
+debt_unowned_boundary=1
+debt_unpinned_dependency=1
+debt_logging_gap=2
