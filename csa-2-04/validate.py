@@ -17,7 +17,9 @@ REQUIRED = ["README.md", "EXERCISE.md", "identity.py", "provenance.py",
  "provided_media/records_summary.txt.prov.json", "provided_media/records_summary_changed.txt",
  "provided_media/payments_memo.txt", "swapped_identity_case/request.json",
  "swapped_identity_case/refusal_log.txt", "reference_run/identity_log.txt",
- "reference_run/provenance_log.txt", "reference_run/reference_run.txt"]
+ "reference_run/provenance_log.txt", "reference_run/reference_run.txt",
+ "part4_exercise/README.md", "part4_exercise/fernwick_specimen_pack.md",
+ "part4_exercise/policy_template.md", "part4_exercise/reference_policy.md"]
 def main():
     errors = []
     for rel in REQUIRED:
@@ -38,6 +40,10 @@ def main():
         "part2_figures/figure1_tiering_diagram.svg": ["NO DOWNWARD LOGON", "TIER 0"],
         "part2_figures/figure2_two_machineries.svg": ["THE LIMITS STRIP", "fragile hint only"],
         "EXERCISE.md": ["permission to test", "one scope widened"],
+        "part4_exercise/README.md": ["written permission to test", "Artefact 2.04-D", "refuses to claim"],
+        "part4_exercise/fernwick_specimen_pack.md": ["written permission to test", "administration flattened"],
+        "part4_exercise/policy_template.md": ["Refuses to claim", "no-downward-logon rule"],
+        "part4_exercise/reference_policy.md": ["refuses to treat a missing watermark as proof of", "no-downward-logon rule", "unknown, never as false"],
         "provided_media/PROVENANCE.md": ["synthetic and course-created", "not evidence of forgery"],
         "swapped_identity_case/refusal_log.txt": ["scope check: FAIL", "VERDICT: REFUSE"],
         "reference_run/identity_log.txt": ["R4-swapped VERDICT: REFUSE", "R1 VERDICT: ALLOW"],

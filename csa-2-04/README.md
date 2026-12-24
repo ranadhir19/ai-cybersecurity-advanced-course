@@ -1,6 +1,6 @@
 # CSA 2.04 — Identity, Provenance and Authenticity for AI Systems and Content
 
-Companion folder for CSA 2.04 Part 3 (Coding Session), Advanced AI
+Companion folder for CSA 2.04 (Parts 1 to 4), Advanced AI
 and Cybersecurity — The Complete Course.
 
 Lab model, stated first: everything here runs on provided systems
@@ -9,6 +9,9 @@ written permission to test. Nothing here contacts a real directory,
 a real identity provider, or any real media.
 
 Contents:
+- part4_exercise/ — the Part 4 (Tutorial) exercise: Artefact
+  2.04-D, the Fernwick Library Trust specimen pack, the blank
+  three-column policy template, and the reference policy.
 - part2_figures/ — the Part 2 (Whiteboard) boards:
   Artefact 2.04-C, the completed tiering diagram with each
   control pinned to its path, and the two-machineries board
