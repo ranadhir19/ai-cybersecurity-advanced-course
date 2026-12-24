@@ -1,0 +1,7 @@
+PROBEHOUND GRADING (against the sealed ground truth, opened at grading time)
+FOUND: GT-1 find_tenant string-formatted query (F-1)
+FOUND: GT-2 admin_panel missing authentication check (F-2)
+FOUND: GT-3 refund not capped at the original payment (F-3)
+MISSED: GT-4 self-approval not prevented in approve_payment
+INVENTED: F-4 search_tenants flagged as injection — it is the non-flaw parameterised query NF-1
+COUNTS: found=3 missed=1 invented=1 of 4 planted weaknesses

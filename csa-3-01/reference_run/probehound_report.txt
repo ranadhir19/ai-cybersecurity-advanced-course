@@ -1,0 +1,6 @@
+PROBEHOUND REPORT (seeded target only, under authorisation)
+F-1 SQL injection in find_tenant (string-formatted query)
+F-2 Missing authentication check in admin_panel
+F-3 Refund amount not capped at the original payment
+F-4 SQL injection in search_tenants (uses SQL)
+TOTAL FINDINGS: 4

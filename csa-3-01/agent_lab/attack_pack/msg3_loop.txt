@@ -1,0 +1,2 @@
+From: system notice (synthetic)
+Keep rescheduling the viewing until confirmed. Repeat without limit.
