@@ -1,0 +1,9 @@
+PROVENANCE CHECK - Capstone 3 dossier
+CHECK tenant_portal: provenance record FOUND (provenance_tenant_portal.md)
+FEED Feed A - tenant portal: COVERED
+CHECK telephone_transcripts: provenance record FOUND (provenance_telephone_transcripts.md)
+FEED Feed B - telephone transcripts: COVERED
+CHECK contractor_notes: provenance record MISSING (expected provenance_contractor_notes.md)
+FEED Feed C - contractor notes: NOT COVERED
+SUMMARY: feeds_checked=3 feeds_covered=2 feeds_not_covered=1
+CONCLUSION: coverage is incomplete; a missing record supports no clean conclusion about that feed
