@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<rect width="1200" height="560" fill="#fcfcf8"/>
+<text x="40" y="50" font-family="sans-serif" font-size="28" font-weight="bold">Artefact 3.01-D — Claim-to-test table (fictional Probehound)</text>
+<text x="40" y="95" font-family="sans-serif" font-size="20">Columns: claim | seeded test | ground truth | found | missed | invented (blank, for Part 3)</text>
+<rect x="40" y="120" width="1120" height="110" fill="#f4f0e2" stroke="#a87c00" stroke-width="3"/>
+<text x="60" y="160" font-family="sans-serif" font-size="22" font-weight="bold">COVERAGE</text>
+<text x="60" y="195" font-family="sans-serif" font-size="20">Seeded target graded against the sealed ground truth. Found: ____ Missed: ____ Invented: ____</text>
+<rect x="40" y="250" width="1120" height="110" fill="#ffffff" stroke="#2152a6" stroke-width="3"/>
+<text x="60" y="290" font-family="sans-serif" font-size="22" font-weight="bold">BUSINESS LOGIC</text>
+<text x="60" y="325" font-family="sans-serif" font-size="20">Rule-only flaws, e.g. a refund that must never exceed the original payment. Result: ____</text>
+<rect x="40" y="380" width="1120" height="110" fill="#ffffff" stroke="#2152a6" stroke-width="3"/>
+<text x="60" y="420" font-family="sans-serif" font-size="22" font-weight="bold">AUTO-REMEDIATION</text>
+<text x="60" y="455" font-family="sans-serif" font-size="20">Every proposed fix audited line by line. Fixes audited: ____ Passed: ____ Failed: ____</text>
+</svg>

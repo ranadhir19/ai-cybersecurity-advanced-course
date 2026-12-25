@@ -6,7 +6,8 @@ written permission to test. Nothing in this folder is directed at any
 real system.
 
 This folder is the companion artefact for CSA 3.01. Part 1 figures
-are in part1_figures/ (Artefacts 3.01-A and 3.01-B). The Part 3 material contains a plain replica of the fictional Triage Clerk
+are in part1_figures/ (Artefacts 3.01-A and 3.01-B). Part 2 figures
+are in part2_figures/ (Artefacts 3.01-C and 3.01-D). The Part 3 material contains a plain replica of the fictional Triage Clerk
 agent for the fictional Aldermere Lettings, runnable uncontained and
 contained against the identical seeded inbox, and a seeded pentest
 trial in which the fictional Probehound tool is graded against a

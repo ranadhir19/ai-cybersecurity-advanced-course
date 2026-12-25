@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<rect width="1200" height="600" fill="#fcfcf8"/>
+<text x="40" y="50" font-family="sans-serif" font-size="28" font-weight="bold">Artefact 3.01-D — Blast-radius diagram (authorisation rings)</text>
+<circle cx="380" cy="330" r="240" fill="none" stroke="#bc261e" stroke-width="5"/>
+<circle cx="380" cy="330" r="180" fill="none" stroke="#a87c00" stroke-width="5"/>
+<circle cx="380" cy="330" r="120" fill="none" stroke="#2152a6" stroke-width="5"/>
+<circle cx="380" cy="330" r="60" fill="#f4f0e2" stroke="#a87c00" stroke-width="4"/>
+<text x="330" y="338" font-family="sans-serif" font-size="20" font-weight="bold">TESTER</text>
+<text x="450" y="160" font-family="sans-serif" font-size="20">Other tenants — REFUSED</text>
+<text x="480" y="230" font-family="sans-serif" font-size="20">Production data — REFUSED</text>
+<text x="470" y="300" font-family="sans-serif" font-size="20">Shared staging — REFUSED</text>
+<text x="470" y="380" font-family="sans-serif" font-size="20">Seeded target — AUTHORISED</text>
+<rect x="760" y="150" width="400" height="330" fill="#ffffff" stroke="#2152a6" stroke-width="3"/>
+<text x="780" y="190" font-family="sans-serif" font-size="22" font-weight="bold">AUTHORISATION RECORD</text>
+<text x="780" y="230" font-family="sans-serif" font-size="20">Authoriser: ____________</text>
+<text x="780" y="270" font-family="sans-serif" font-size="20">Scope: seeded target only</text>
+<text x="780" y="310" font-family="sans-serif" font-size="20">Audit trail: ____________</text>
+<text x="780" y="350" font-family="sans-serif" font-size="20">Log location: ____________</text>
+<text x="780" y="390" font-family="sans-serif" font-size="20">Expiry: ____________</text>
+<text x="780" y="430" font-family="sans-serif" font-size="20">No ring left unmarked.</text>
+</svg>
