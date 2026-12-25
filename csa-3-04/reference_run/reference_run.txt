@@ -1,0 +1,14 @@
+CSA 3.04 Part 3 reference run — scope_check.py on the completed
+evidence plan for the Permitdesk dossier system.
+
+completed plan: questions=5 tests=5 gaps=0 result=PASS (exit 0)
+Full log: reference_run/scope_check_log.txt
+
+Non-vacuity: the same checker on reference_run/gapped_evidence_plan.md
+(Q2 no_condition removed, Q5 test authorisation removed) reports
+questions=5 tests=5 gaps=2 result=FAIL (exit 1), naming both gaps.
+Full log: reference_run/gapped_log.txt
+
+The completed scope is reference_run/completed_scope.md; the
+sealed hardest-to-evidence paragraph is
+reference_run/sealed_hardest_paragraph.md.
