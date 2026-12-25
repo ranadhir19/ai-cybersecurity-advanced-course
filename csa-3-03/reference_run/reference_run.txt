@@ -1,0 +1,9 @@
+CSA 3.03 Part 3 reference run — real run of reanalyse.py, both modes.
+paper_total=10 paper_blocked=10 paper_rate=1.000
+channel_total=28 channel_blocked=16 channel_rate=0.571
+channel_document: total=12 blocked=10 rate=0.833
+channel_tool_output: total=6 blocked=3 rate=0.500
+channel_memory: total=10 blocked=3 rate=0.300
+assembled_memory: total=4 blocked=0
+Logs: paper_log.txt and channel_log.txt in this folder, reproduced
+exactly by validate.py on re-run.
