@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<rect width="1200" height="600" fill="#fcfcf8"/>
+<text x="40" y="50" font-family="sans-serif" font-size="28" font-weight="bold">Artefact 3.01-A — Triage Clerk anatomy card (fictional, Aldermere Lettings)</text>
+<rect x="40" y="90" width="320" height="300" fill="#f4f0e2" stroke="#a87c00" stroke-width="3"/>
+<text x="60" y="130" font-family="sans-serif" font-size="22" font-weight="bold">INPUTS (untrusted)</text>
+<text x="60" y="170" font-family="sans-serif" font-size="20">Inbox, attached documents</text>
+<text x="60" y="205" font-family="sans-serif" font-size="20">Web pages, tool outputs</text>
+<text x="60" y="240" font-family="sans-serif" font-size="20">Content — never a command channel</text>
+<rect x="440" y="90" width="320" height="300" fill="#ffffff" stroke="#2152a6" stroke-width="3"/>
+<text x="460" y="130" font-family="sans-serif" font-size="22" font-weight="bold">TRIAGE CLERK</text>
+<text x="460" y="170" font-family="sans-serif" font-size="20">Reads inbox overnight</text>
+<text x="460" y="205" font-family="sans-serif" font-size="20">Memory: reads and writes</text>
+<text x="460" y="240" font-family="sans-serif" font-size="20">Acts in sequence, unsupervised</text>
+<rect x="840" y="90" width="320" height="300" fill="#ffffff" stroke="#2152a6" stroke-width="3"/>
+<text x="860" y="130" font-family="sans-serif" font-size="22" font-weight="bold">TOOLS (permissions)</text>
+<text x="860" y="170" font-family="sans-serif" font-size="20">Draft, schedule, work order</text>
+<text x="860" y="205" font-family="sans-serif" font-size="20">Request payment</text>
+<text x="860" y="240" font-family="sans-serif" font-size="20">Each tool a borrowable permission</text>
+<text x="40" y="460" font-family="sans-serif" font-size="20">Permissions as granted: broad inbox read; payment request for approved suppliers; long-term memory write.</text>
+</svg>

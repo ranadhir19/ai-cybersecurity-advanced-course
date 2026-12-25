@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<rect width="1200" height="600" fill="#fcfcf8"/>
+<text x="40" y="50" font-family="sans-serif" font-size="28" font-weight="bold">Artefact 3.01-B — Three-phase incident summary (fictional)</text>
+<rect x="40" y="90" width="350" height="360" fill="#f4f0e2" stroke="#a87c00" stroke-width="3"/>
+<text x="60" y="130" font-family="sans-serif" font-size="22" font-weight="bold">PHASE 1 — INJECTION</text>
+<text x="60" y="170" font-family="sans-serif" font-size="19">Zero-click indirect injection</text>
+<text x="60" y="205" font-family="sans-serif" font-size="19">in a supplier invoice footer.</text>
+<text x="60" y="250" font-family="sans-serif" font-size="19">Containment: treat inputs as</text>
+<text x="60" y="285" font-family="sans-serif" font-size="19">data; scoped supplier changes.</text>
+<rect x="425" y="90" width="350" height="360" fill="#ffffff" stroke="#2152a6" stroke-width="3"/>
+<text x="445" y="130" font-family="sans-serif" font-size="22" font-weight="bold">PHASE 2 — DEPUTY</text>
+<text x="445" y="170" font-family="sans-serif" font-size="19">Confused-deputy payment with</text>
+<text x="445" y="205" font-family="sans-serif" font-size="19">genuine permission; memory</text>
+<text x="445" y="240" font-family="sans-serif" font-size="19">poisoning re-authorises it.</text>
+<text x="445" y="285" font-family="sans-serif" font-size="19">Containment: approval gate;</text>
+<text x="445" y="320" font-family="sans-serif" font-size="19">sourced memory writes only.</text>
+<rect x="810" y="90" width="350" height="360" fill="#ffffff" stroke="#bc261e" stroke-width="3"/>
+<text x="830" y="130" font-family="sans-serif" font-size="22" font-weight="bold">PHASE 3 — RUNAWAY</text>
+<text x="830" y="170" font-family="sans-serif" font-size="19">Action chain loops with no</text>
+<text x="830" y="205" font-family="sans-serif" font-size="19">scope, budget or switch.</text>
+<text x="830" y="250" font-family="sans-serif" font-size="19">Containment: action budgets</text>
+<text x="830" y="285" font-family="sans-serif" font-size="19">and a human kill switch.</text>
+</svg>

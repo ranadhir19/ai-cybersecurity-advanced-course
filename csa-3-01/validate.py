@@ -14,6 +14,8 @@ REQUIRED = ["README.md", "EXERCISE.md", "validate.py",
  "pentest_trial/authorisation.md", "pentest_trial/probehound.py",
  "pentest_trial/fix_audit.md", "pentest_trial/proposed_fixes/fix1_parameterised_query.txt",
  "pentest_trial/proposed_fixes/fix2_refund_cap.txt",
+ "part1_figures/README.md", "part1_figures/figure1_triage_clerk_anatomy.svg",
+ "part1_figures/figure2_three_phase_incident.svg",
  "reference_run/uncontained_log.txt", "reference_run/contained_log.txt",
  "reference_run/probehound_report.txt", "reference_run/grading.txt",
  "reference_run/fix_audit_verdicts.txt", "reference_run/reference_run.txt"]
@@ -37,6 +39,9 @@ def main():
         "reference_run/contained_log.txt": ["REFUSED", "approval gate"],
         "reference_run/uncontained_log.txt": ["payment_to_unapproved_payee=YES"],
         "reference_run/grading.txt": ["found=3 missed=1 invented=1"],
+        "part1_figures/README.md": ["Artefact 3.01-A", "written permission to test"],
+        "part1_figures/figure1_triage_clerk_anatomy.svg": ["Triage Clerk anatomy"],
+        "part1_figures/figure2_three_phase_incident.svg": ["Three-phase incident"],
         "reference_run/fix_audit_verdicts.txt": ["VERDICT: FAIL", "VERDICT: PASS"],
     }.items():
         fp = ROOT / rel
