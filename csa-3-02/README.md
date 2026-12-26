@@ -41,6 +41,10 @@ course's own words, no framework text is reproduced, and the
 framework is voluntary guidance with no pass mark — the mapping is
 work, not a certificate.
 
+## Part 1 figures
+
+- part1_figures/ — Artefacts 3.02-A and 3.02-B (Northmere estate card; four-functions summary card with the three gaps).
+
 ## Run it
 
     python3 governance_pack/build_pack.py
