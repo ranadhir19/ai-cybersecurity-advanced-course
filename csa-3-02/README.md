@@ -45,6 +45,10 @@ work, not a certificate.
 
 - part1_figures/ — Artefacts 3.02-A and 3.02-B (Northmere estate card; four-functions summary card with the three gaps).
 
+## Part 2 figures and worksheets
+
+- part2_figures/ — Artefact 3.02-C (the Northmere RMF mapping board, gaps circled) and Artefact 3.02-D (blank debt-ledger template and trilemma worksheet).
+
 ## Run it
 
     python3 governance_pack/build_pack.py
