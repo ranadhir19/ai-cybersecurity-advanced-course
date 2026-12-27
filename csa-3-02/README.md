@@ -49,6 +49,10 @@ work, not a certificate.
 
 - part2_figures/ — Artefact 3.02-C (the Northmere RMF mapping board, gaps circled) and Artefact 3.02-D (blank debt-ledger template and trilemma worksheet).
 
+## Part 4 specimen pack
+
+- part4_specimen/ — Artefact 3.02-E (the Sablewick Logistics specimen pack: estate summary, three candidate risks with evidence, debt register summary, spending line, blank board one-pager template, and a reference one-pager that prices its own choice). Sablewick Logistics is a fictional freight firm invented for this course; every figure in the pack is synthetic and course-created.
+
 ## Run it
 
     python3 governance_pack/build_pack.py

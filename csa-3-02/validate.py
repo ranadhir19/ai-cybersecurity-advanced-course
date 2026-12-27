@@ -29,7 +29,14 @@ REQUIRED = ["README.md", "EXERCISE.md", "validate.py",
  "reference_run/debt_register.md",
  "reference_run/crypto_agility_inventory.md",
  "reference_run/shadow_census.md",
- "reference_run/reference_run.txt"]
+ "reference_run/reference_run.txt",
+ "part4_specimen/README.md",
+ "part4_specimen/estate_summary.md",
+ "part4_specimen/candidate_risks.md",
+ "part4_specimen/debt_register_summary.md",
+ "part4_specimen/spending_line.md",
+ "part4_specimen/one_pager_template.md",
+ "part4_specimen/reference_solution/reference_one_pager.md"]
 OUTPUTS = ["rmf_mapping.md", "incident_check.txt", "debt_register.md",
  "crypto_agility_inventory.md", "shadow_census.md", "reference_run.txt"]
 
@@ -62,6 +69,13 @@ def main():
         "reference_run/shadow_census.md": ["mapped=1 retired=1 total=2"],
         "reference_run/debt_register.md": ["undocumented_change: 2", "total: 7"],
         "reference_run/rmf_mapping.md": ["GAP — no owner recorded"],
+        "part4_specimen/README.md": ["written permission to test", "Artefact 3.02-E", "Pass mark 7 of 10"],
+        "part4_specimen/estate_summary.md": ["NOT RECORDED", "four systems in the estate"],
+        "part4_specimen/candidate_risks.md": ["harvest now, decrypt later"],
+        "part4_specimen/debt_register_summary.md": ["Register total: 7 entries"],
+        "part4_specimen/spending_line.md": ["1.9 million per month"],
+        "part4_specimen/one_pager_template.md": ["Price written here, or the trilemma marks are"],
+        "part4_specimen/reference_solution/reference_one_pager.md": ["The one sentence the board should remember", "Capability forgone"],
     }.items():
         fp = ROOT / rel
         if fp.exists():
