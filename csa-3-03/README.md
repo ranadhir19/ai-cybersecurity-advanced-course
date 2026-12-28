@@ -17,3 +17,5 @@ Part 1 artefacts (part1_artefacts/): the two-paper close-reading
 worksheet (3.03-A) and the two fictional rehearsal papers,
 Latchkey (3.03-B) and Meridian (3.03-C), each labelled fictional
 on its first page.
+
+Part 2 artefacts (part2_artefacts/): the claim-versus-evidence diagrams (3.03-D) and the deciding-experiment cards (3.03-E).
