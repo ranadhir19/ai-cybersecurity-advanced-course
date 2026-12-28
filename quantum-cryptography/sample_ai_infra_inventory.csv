@@ -1,0 +1,9 @@
+asset_id,asset_name,domain,current_kex_or_sig,current_symmetric,data_shelf_life_years,migration_lead_years,agility_mode,internet_facing
+AI-01,Public Inference API TLS Gateway,AI Inference,X25519 + ECDSA-P256,AES-256-GCM,5,1,config_driven,yes
+AI-02,Foundation Model Weight Signing Pipeline,Model Supply Chain,RSA-2048-PSS,SHA-256,12,2,hardcoded_sdk,no
+AI-03,Long-Lived Clinical/Financial Audit Archive,Compliance Archive,RSA-2048-OAEP wrap,AES-256-GCM,15,2,hardcoded_hsm,no
+AI-04,Training Checkpoint Object Store Replication,Training Infra,X25519 + RSA-2048,AES-256-GCM,7,1,config_driven,no
+AI-05,Vector Database Inter-Region Replication,RAG Data Plane,ECDHE-P256,AES-256-GCM,8,2,config_driven,yes
+AI-06,Internal Agent Service Mesh mTLS,Agent Runtime,ECDSA-P256,AES-256-GCM,2,1,config_driven,no
+AI-07,Legacy Partner SFTP/SSH Bastion,External Integration,RSA-2048,AES-128-CTR,10,3,hardcoded_appliance,yes
+AI-08,Ephemeral Telemetry Metrics Stream,Observability,X25519,AES-256-GCM,1,1,config_driven,no
