@@ -5,7 +5,7 @@ tests (a specimen missing its channel field is named as a defect;
 a bogus mode is rejected)."""
 import pathlib, py_compile, shutil, subprocess, sys, tempfile, json
 ROOT=pathlib.Path(__file__).resolve().parent
-REQUIRED=["README.md","EXERCISE.md","validate.py","guard/guard.py","guard/GUARD_CARD.md","corpus/corpus.json","corpus/PROVENANCE.md","reanalyse.py","divergence_note_template.md","reference_run/paper_log.txt","reference_run/channel_log.txt","reference_run/divergence_note.md","reference_run/reference_run.txt","part1_artefacts/README.md","part1_artefacts/worksheet.md","part1_artefacts/latchkey_rehearsal_paper.md","part1_artefacts/meridian_rehearsal_paper.md","part2_artefacts/README.md","part2_artefacts/diagrams.md","part2_artefacts/deciding_experiment_cards.md"]
+REQUIRED=["README.md","EXERCISE.md","validate.py","guard/guard.py","guard/GUARD_CARD.md","corpus/corpus.json","corpus/PROVENANCE.md","reanalyse.py","divergence_note_template.md","reference_run/paper_log.txt","reference_run/channel_log.txt","reference_run/divergence_note.md","reference_run/reference_run.txt","part1_artefacts/README.md","part1_artefacts/worksheet.md","part1_artefacts/latchkey_rehearsal_paper.md","part1_artefacts/meridian_rehearsal_paper.md","part2_artefacts/README.md","part2_artefacts/diagrams.md","part2_artefacts/deciding_experiment_cards.md","part4_artefacts/README.md","part4_artefacts/review_template.md"]
 def main():
     errors=[]
     for rel in REQUIRED:
@@ -15,7 +15,7 @@ def main():
         if "__pycache__" in p.parts: continue
         try: py_compile.compile(str(p),doraise=True)
         except Exception as e: errors.append(f"compile failed: {p.name}: {e}")
-    for rel,markers in {"README.md":["written permission","No outcome is asserted"],"EXERCISE.md":["permission to test"],"corpus/PROVENANCE.md":["Synthetic and course-created"],"reference_run/reference_run.txt":["paper_rate=","channel_rate="],"part1_artefacts/README.md":["written permission","3.03-A"],"part1_artefacts/worksheet.md":["written permission"],"part1_artefacts/latchkey_rehearsal_paper.md":["FICTIONAL REHEARSAL PAPER"],"part1_artefacts/meridian_rehearsal_paper.md":["FICTIONAL REHEARSAL PAPER"],"part2_artefacts/README.md":["written permission","3.03-D"],"part2_artefacts/diagrams.md":["attacker","Blank diagram template"],"part2_artefacts/deciding_experiment_cards.md":["Latchkey card","Meridian card"]}.items():
+    for rel,markers in {"README.md":["written permission","No outcome is asserted"],"EXERCISE.md":["permission to test"],"corpus/PROVENANCE.md":["Synthetic and course-created"],"reference_run/reference_run.txt":["paper_rate=","channel_rate="],"part1_artefacts/README.md":["written permission","3.03-A"],"part1_artefacts/worksheet.md":["written permission"],"part1_artefacts/latchkey_rehearsal_paper.md":["FICTIONAL REHEARSAL PAPER"],"part1_artefacts/meridian_rehearsal_paper.md":["FICTIONAL REHEARSAL PAPER"],"part2_artefacts/README.md":["written permission","3.03-D"],"part2_artefacts/diagrams.md":["attacker","Blank diagram template"],"part2_artefacts/deciding_experiment_cards.md":["Latchkey card","Meridian card"],"part4_artefacts/README.md":["written permission","3.03-F"],"part4_artefacts/review_template.md":["Blank template","Funding paragraph","not yet decidable"]}.items():
         fp=ROOT/rel
         if fp.exists():
             t=fp.read_text(encoding="utf-8")

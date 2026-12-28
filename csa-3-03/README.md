@@ -19,3 +19,5 @@ Latchkey (3.03-B) and Meridian (3.03-C), each labelled fictional
 on its first page.
 
 Part 2 artefacts (part2_artefacts/): the claim-versus-evidence diagrams (3.03-D) and the deciding-experiment cards (3.03-E).
+
+Part 4 artefacts (part4_artefacts/): the course review template (3.03-F), blank and annotated, extended for a two-paper topic with a funding paragraph.
