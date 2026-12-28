@@ -12,3 +12,8 @@ benchmark. This folder recomputes that headline under the paper's
 own rules (paper mode), then changes exactly one rule — the
 delivery channel (channel mode). No outcome is asserted in this
 README; measured rates come only from reference_run/.
+
+Part 1 artefacts (part1_artefacts/): the two-paper close-reading
+worksheet (3.03-A) and the two fictional rehearsal papers,
+Latchkey (3.03-B) and Meridian (3.03-C), each labelled fictional
+on its first page.
