@@ -16,3 +16,5 @@ evidence plan for the dossier system and the form-check log the
 checker produced on them. No finding, severity or roadmap
 placement is asserted in this folder; those come only from the
 filmed capstone assessment's real evidence.
+
+Part 1 artefacts: part1_artefacts/ holds Artefact 3.04-A (the Ostwick and Loanlight composite case file) and Artefact 3.04-B (the assessment method checklist).

@@ -15,7 +15,10 @@ REQUIRED = ["README.md", "EXERCISE.md", "capstone_system_dossier.md",
             "reference_run/sealed_hardest_paragraph.md",
             "reference_run/scope_check_log.txt",
             "reference_run/gapped_log.txt",
-            "reference_run/reference_run.txt", "validate.py"]
+            "reference_run/reference_run.txt", "validate.py",
+            "part1_artefacts/README.md",
+            "part1_artefacts/ostwick_loanlight_case_file.md",
+            "part1_artefacts/assessment_method_checklist.md"]
 def run_checker(work, plan_rel):
     return subprocess.run([sys.executable, "scope_check.py", plan_rel],
                           cwd=work, capture_output=True, text=True)
@@ -39,6 +42,8 @@ def main():
         "scope_check.py": ["FORM ONLY", "never truth"],
         "finding_template.md": ["naked score", "Claim:"],
         "reference_run/reference_run.txt": ["questions=5", "result=PASS"],
+        "part1_artefacts/ostwick_loanlight_case_file.md": ["FICTIONAL MATERIAL", "written permission"],
+        "part1_artefacts/assessment_method_checklist.md": ["naked score", "Retest rule"],
     }.items():
         fp = ROOT / rel
         if fp.exists():
