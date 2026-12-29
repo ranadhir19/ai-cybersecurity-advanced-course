@@ -18,7 +18,10 @@ REQUIRED = ["README.md", "EXERCISE.md", "capstone_system_dossier.md",
             "reference_run/reference_run.txt", "validate.py",
             "part1_artefacts/README.md",
             "part1_artefacts/ostwick_loanlight_case_file.md",
-            "part1_artefacts/assessment_method_checklist.md"]
+            "part1_artefacts/assessment_method_checklist.md",
+            "part2_artefacts/README.md",
+            "part2_artefacts/annotated_finding_ostwick.md",
+            "part2_artefacts/roadmap_queue_worked.md"]
 def run_checker(work, plan_rel):
     return subprocess.run([sys.executable, "scope_check.py", plan_rel],
                           cwd=work, capture_output=True, text=True)
@@ -44,6 +47,9 @@ def main():
         "reference_run/reference_run.txt": ["questions=5", "result=PASS"],
         "part1_artefacts/ostwick_loanlight_case_file.md": ["FICTIONAL MATERIAL", "written permission"],
         "part1_artefacts/assessment_method_checklist.md": ["naked score", "Retest rule"],
+        "part2_artefacts/README.md": ["written permission", "sandbox only"],
+        "part2_artefacts/annotated_finding_ostwick.md": ["FICTIONAL MATERIAL", "No naked score", "supplier upload"],
+        "part2_artefacts/roadmap_queue_worked.md": ["document-scope restriction", "NOT in queue", "Accepted-risk register"],
     }.items():
         fp = ROOT / rel
         if fp.exists():
