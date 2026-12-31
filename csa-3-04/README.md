@@ -20,3 +20,5 @@ filmed capstone assessment's real evidence.
 Part 1 artefacts: part1_artefacts/ holds Artefact 3.04-A (the Ostwick and Loanlight composite case file) and Artefact 3.04-B (the assessment method checklist).
 
 Part 2 artefacts: part2_artefacts/ holds Artefact 3.04-C annotated version (the Ostwick agent-steering finding worked through all six fields) and Artefact 3.04-D worked version (the worked roadmap queue with its accepted-risk register).
+
+Part 4 artefacts: part4_artefacts/ holds Artefact 3.04-E (the two sample findings for the grading exercise, in full, with a sealed grading key).

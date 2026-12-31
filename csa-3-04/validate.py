@@ -21,7 +21,10 @@ REQUIRED = ["README.md", "EXERCISE.md", "capstone_system_dossier.md",
             "part1_artefacts/assessment_method_checklist.md",
             "part2_artefacts/README.md",
             "part2_artefacts/annotated_finding_ostwick.md",
-            "part2_artefacts/roadmap_queue_worked.md"]
+            "part2_artefacts/roadmap_queue_worked.md",
+            "part4_artefacts/README.md",
+            "part4_artefacts/sample_findings.md",
+            "part4_artefacts/sealed_grading_key.md"]
 def run_checker(work, plan_rel):
     return subprocess.run([sys.executable, "scope_check.py", plan_rel],
                           cwd=work, capture_output=True, text=True)
@@ -50,6 +53,9 @@ def main():
         "part2_artefacts/README.md": ["written permission", "sandbox only"],
         "part2_artefacts/annotated_finding_ostwick.md": ["FICTIONAL MATERIAL", "No naked score", "supplier upload"],
         "part2_artefacts/roadmap_queue_worked.md": ["document-scope restriction", "NOT in queue", "Accepted-risk register"],
+        "part4_artefacts/README.md": ["written permission", "sealed grading key"],
+        "part4_artefacts/sample_findings.md": ["FICTIONAL MATERIAL", "written permission", "T-4471", "No naked score" if False else "Pass mark: 7 of 10"],
+        "part4_artefacts/sealed_grading_key.md": ["SEALED", "No naked score stands", "supplier stream"],
     }.items():
         fp = ROOT / rel
         if fp.exists():
